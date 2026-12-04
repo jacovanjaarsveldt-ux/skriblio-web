@@ -4,6 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio, not here</title>
 <meta name="description" content="nothing at this address." />
 <meta name="robots" content="noindex" />
@@ -12,7 +13,7 @@
 <link rel="apple-touch-icon" href="assets/icon-180.png" />
 <meta name="p:domain_verify" content="b23deaed48404744cd5390a9a269fcb9" />
 <meta property="og:site_name" content="skriblio" />
-<meta property="og:locale" content="en" />
+<meta property="og:locale" content="en_GB" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="skriblio, not here" />
 <meta property="og:description" content="nothing at this address." />
@@ -47,6 +48,7 @@
       <a href="desktop/">desktop companion</a>
       <a href="whats-new/">what's new</a>
       <a href="support/">support</a>
+      <a href="#lang">language</a>
     </nav>
   </div>
 </header>
@@ -70,6 +72,13 @@
       <a href="support/">support</a>
       <a href="privacy/">privacy</a>
       <a href="terms/">terms</a>
+    </nav>
+    <nav aria-label="languages" id="lang">
+      <a href="./" lang="en" hreflang="en" aria-current="true">english</a>
+      <a href="de/" lang="de" hreflang="de">deutsch</a>
+      <a href="fr/" lang="fr" hreflang="fr">français</a>
+      <a href="es/" lang="es" hreflang="es">español</a>
+      <a href="it/" lang="it" hreflang="it">italiano</a>
     </nav>
     <p>skriblio is made by steady labs (pty) ltd.</p>
   </div>

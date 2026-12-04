@@ -1,14 +1,366 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://skriblio.com/</loc></url>
-  <url><loc>https://skriblio.com/desktop/</loc></url>
-  <url><loc>https://skriblio.com/mac/</loc></url>
-  <url><loc>https://skriblio.com/windows/</loc></url>
-  <url><loc>https://skriblio.com/download/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://skriblio.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/mac/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/mac/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/mac/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/mac/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/mac/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/mac/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/mac/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/de/mac/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/mac/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/mac/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/mac/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/mac/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/mac/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/mac/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/fr/mac/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/mac/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/mac/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/mac/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/mac/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/mac/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/mac/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/es/mac/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/mac/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/mac/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/mac/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/mac/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/mac/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/mac/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/it/mac/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/mac/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/mac/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/mac/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/mac/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/mac/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/mac/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/desktop/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/desktop/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/desktop/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/desktop/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/desktop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/desktop/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/de/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/desktop/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/desktop/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/desktop/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/desktop/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/desktop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/desktop/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/fr/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/desktop/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/desktop/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/desktop/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/desktop/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/desktop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/desktop/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/es/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/desktop/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/desktop/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/desktop/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/desktop/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/desktop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/desktop/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/it/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/desktop/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/desktop/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/desktop/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/desktop/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/desktop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/desktop/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/windows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/windows/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/windows/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/windows/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/windows/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/windows/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/windows/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/de/windows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/windows/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/windows/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/windows/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/windows/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/windows/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/windows/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/fr/windows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/windows/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/windows/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/windows/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/windows/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/windows/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/windows/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/es/windows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/windows/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/windows/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/windows/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/windows/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/windows/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/windows/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/it/windows/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/windows/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/windows/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/windows/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/windows/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/windows/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/windows/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/download/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/download/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/download/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/download/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/download/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/download/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/de/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/download/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/download/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/download/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/download/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/download/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/download/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/fr/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/download/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/download/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/download/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/download/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/download/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/download/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/es/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/download/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/download/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/download/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/download/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/download/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/download/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/it/download/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/download/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/download/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/download/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/download/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/download/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/download/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/prompts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/prompts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/prompts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/prompts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/prompts/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/prompts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/prompts/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/de/prompts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/prompts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/prompts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/prompts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/prompts/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/prompts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/prompts/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/fr/prompts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/prompts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/prompts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/prompts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/prompts/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/prompts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/prompts/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/es/prompts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/prompts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/prompts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/prompts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/prompts/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/prompts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/prompts/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/it/prompts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/prompts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/prompts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/prompts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/prompts/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/prompts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/prompts/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/support/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/support/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/support/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/support/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/support/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/de/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/support/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/support/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/support/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/support/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/support/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/fr/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/support/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/support/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/support/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/support/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/support/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/es/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/support/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/support/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/support/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/support/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/support/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/it/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/support/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/support/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/support/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/support/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/support/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/delete-account/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/de/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/delete-account/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/fr/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/delete-account/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/es/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/delete-account/" />
+  </url>
+  <url>
+    <loc>https://skriblio.com/it/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skriblio.com/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://skriblio.com/de/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://skriblio.com/es/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://skriblio.com/it/delete-account/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skriblio.com/delete-account/" />
+  </url>
   <url><loc>https://skriblio.com/whats-new/</loc></url>
-  <url><loc>https://skriblio.com/prompts/</loc></url>
-  <url><loc>https://skriblio.com/support/</loc></url>
-  <url><loc>https://skriblio.com/delete-account/</loc></url>
   <url><loc>https://skriblio.com/privacy/</loc></url>
   <url><loc>https://skriblio.com/privacy/processors/</loc></url>
   <url><loc>https://skriblio.com/terms/</loc></url>

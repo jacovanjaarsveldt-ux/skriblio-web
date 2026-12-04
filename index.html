@@ -4,17 +4,28 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio, a journal with a banana in it</title>
-<meta name="description" content="a journal for iphone and android with a banana in it. write an entry, say it as a voice note or photograph a page of your paper notebook. hang the ones you love on a memory tree, and keep a banana for company." />
+<meta name="description" content="a journal for iphone and android with a banana in it. write an entry, say it as a voice note or add photos of moments from your life. hang the ones you love on a memory tree, and keep a banana for company." />
 <link rel="canonical" href="https://skriblio.com/" />
+<link rel="alternate" hreflang="en" href="https://skriblio.com/" />
+<link rel="alternate" hreflang="de" href="https://skriblio.com/de/" />
+<link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/" />
+<link rel="alternate" hreflang="es" href="https://skriblio.com/es/" />
+<link rel="alternate" hreflang="it" href="https://skriblio.com/it/" />
+<link rel="alternate" hreflang="x-default" href="https://skriblio.com/" />
 <link rel="icon" href="favicon.png?v=ned" type="image/png" sizes="32x32" />
 <link rel="apple-touch-icon" href="assets/icon-180.png" />
 <meta name="p:domain_verify" content="b23deaed48404744cd5390a9a269fcb9" />
 <meta property="og:site_name" content="skriblio" />
-<meta property="og:locale" content="en" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="it_IT" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="skriblio, a journal with a banana in it" />
-<meta property="og:description" content="a journal for iphone and android with a banana in it. write an entry, say it as a voice note or photograph a page of your paper notebook. hang the ones you love on a memory tree, and keep a banana for company." />
+<meta property="og:description" content="a journal for iphone and android with a banana in it. write an entry, say it as a voice note or add photos of moments from your life. hang the ones you love on a memory tree, and keep a banana for company." />
 <meta property="og:url" content="https://skriblio.com/" />
 <meta property="og:image" content="https://skriblio.com/assets/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -22,7 +33,7 @@
 <meta property="og:image:alt" content="a journal with a banana in it. ned is a round banana on cream." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="skriblio, a journal with a banana in it" />
-<meta name="twitter:description" content="a journal for iphone and android with a banana in it. write an entry, say it as a voice note or photograph a page of your paper notebook. hang the ones you love on a memory tree, and keep a banana for company." />
+<meta name="twitter:description" content="a journal for iphone and android with a banana in it. write an entry, say it as a voice note or add photos of moments from your life. hang the ones you love on a memory tree, and keep a banana for company." />
 <meta name="twitter:image" content="https://skriblio.com/assets/og.png" />
 <meta name="twitter:image:alt" content="a journal with a banana in it. ned is a round banana on cream." />
 <meta name="theme-color" content="#F6EBD2" />
@@ -46,6 +57,7 @@
       <a href="desktop/">desktop companion</a>
       <a href="whats-new/">what's new</a>
       <a href="support/">support</a>
+      <a href="#lang">language</a>
     </nav>
   </div>
 </header>
@@ -54,7 +66,7 @@
 <section class="hm-hero" aria-labelledby="h">
   <div class="hm-hero-copy">
     <h1 id="h">a journal with a banana in it.</h1>
-    <p class="hm-lead">write about your day on your phone, say it as a voice note, or keep using your paper notebook. photograph a page and skriblio can turn the handwriting into text you can search. the entries you favourite hang on a tree that grows over the months. and there's a banana. it knows which days you journaled, nothing more, and it gets up to things when you stay away.</p>
+    <p class="hm-lead">write about your day on your phone, say it as a voice note, or add photos of the moments you want to keep. the entries you favourite hang on a tree that grows over the months. and there's a banana. it knows which days you journaled, nothing more, and it gets up to things when you stay away.</p>
     <div class="badges"><a class="badge" href="https://apps.apple.com/app/id6807967868"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.8-3.1-.8-1.6 0-3.1.9-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.1.8 1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.7-1-2.7-4.2zM14.1 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg><span>app store</span></a><a class="badge" href="https://play.google.com/store/apps/details?id=com.steadylabs.skriblio.app"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3.5v17c0 .6.7 1 1.2.7l14.3-8.2c.6-.3.6-1.1 0-1.4L5.2 3.4C4.7 3.1 4 3.4 4 3.5z"/></svg><span>google play</span></a></div>
   </div>
   <figure class="pf"><span class="pf-bezel"><img src="img/product/125/home.jpg?v=130" alt="this is the skriblio home screen by day. a banana with a mail bag stands in the middle of a warm cream sky with a small snail near the ground. at the bottom is a card with a 'start writing' field and 'voice', 'photo' and 'prompt' buttons above the tab bar." width="330" height="717" fetchpriority="high" /></span></figure>
@@ -71,7 +83,8 @@
 <section class="hm hm-split flip" id="ways" aria-labelledby="ways-h">
   <div class="hm-copy">
     <h2 id="ways-h">three ways to journal.</h2>
-    <p class="hm-lead">you can type an entry, say it out loud as a voice note, or take a photo of a page from your paper notebook. skriblio can turn the handwriting into text so you can search for it later, and it keeps the photo exactly as you took it. all three end up in the same journal, and an entry from your phone or your computer sits next to a page from your notebook.</p>
+    <p class="hm-lead">you can type an entry, say it out loud as a voice note, or add a photo of a moment from your day. all three end up in the same journal, and an entry from your phone sits next to one from your computer.</p>
+    <p class="hm-lead">if you keep a paper notebook, skriblio suits you too, with prompts and ways to journal to try on the page. you can also photograph a notebook page, and skriblio turns the handwriting into text you can search.</p>
     <p class="hm-lead">if you already wrote in your notebook today, you can tap 'i wrote on paper' and skriblio marks the day without uploading anything. it asks you first, so a stray tap does nothing.</p>
   </div>
   <figure class="pf"><span class="pf-bezel"><img src="img/product/home-ways.jpg?v=131" alt="this is the first run screen 'three ways to journal'. three rows give the ways in order: type it in your phone, record an entry, and take a photo of something from your day. the banana stands at the right above a 'next' button." width="330" height="718" loading="lazy" decoding="async" /></span></figure>
@@ -112,7 +125,7 @@
     <div class="pc">
       <div class="pc-top"><span>today's prompt</span><span>get a prompt</span></div>
       <p class="pc-text">someone you thought about today and didn't message.</p>
-      <div class="pc-row" aria-hidden="true"><span>scan</span><span>type</span><span>voice</span></div>
+      <div class="pc-row" aria-hidden="true"><span>photo</span><span>type</span><span>voice</span></div>
     </div>
     <div class="pc">
       <div class="pc-top"><span>from the library</span><span>2 min</span></div>
@@ -127,7 +140,7 @@
     <div class="pc">
       <div class="pc-top"><span>today's prompt</span><span>another day</span></div>
       <p class="pc-text">you keep putting off a job that would take ten minutes.</p>
-      <div class="pc-row" aria-hidden="true"><span>scan</span><span>type</span><span>voice</span></div>
+      <div class="pc-row" aria-hidden="true"><span>photo</span><span>type</span><span>voice</span></div>
     </div>
   </div>
 </section>
@@ -174,7 +187,7 @@
 <section class="hm hm-split" id="school" aria-labelledby="school-h">
   <div class="hm-copy">
     <h2 id="school-h">journal school.</h2>
-    <p class="hm-lead">journal school has 16 ways to journal, from morning pages to the captain's log, and each comes with the steps. it also has short reads on the history of diaries and ideas for your paper notebook.</p>
+    <p class="hm-lead">journal school has ways to journal, from morning pages to the captain's log, and each comes with the steps. it also has short reads on the history of diaries and ideas for your paper notebook.</p>
     <p class="hm-lead">when you're new, 'your first ten' on the home screen lists ten things to try, and each one ticks itself once you've done it.</p>
   </div>
   <figure class="pf"><span class="pf-bezel"><img src="img/product/125/journal-school.jpg?v=130" alt="this is journal school on the 'formats' tab, a list of ways to journal. pillow book, two columns and captain's log each have a time and a short line, and evening review starts below." width="330" height="717" loading="lazy" decoding="async" /></span></figure>
@@ -200,7 +213,7 @@
   <div class="faq hm-faq" aria-label="questions">
     <details><summary>do i have to journal every day?</summary><p>you don't have to. a quiet day is fine and there's no streak to lose. your banana just gets restless after a few quiet days.</p></details>
     <details><summary>what's a prompt?</summary><p>a prompt is one short thing to answer when you don't know where to start. the dice in the writing line gives you a quick one, and 'prompt' on the card opens the library with more. <a href="prompts/">here's how they look.</a></p></details>
-    <details><summary>do i need a paper notebook?</summary><p>you don't. typing an entry or recording a voice note counts just the same. if you do keep a notebook, a photo of a page goes into your journal with everything else.</p></details>
+    <details><summary>do i need a paper notebook?</summary><p>you don't. typing an entry, recording a voice note or adding a photo of a moment counts just the same. if you do keep a notebook, skriblio suits that too, and it has prompts and ways to journal for the page.</p></details>
     <details><summary>what does the banana know about me?</summary><p>which days you journaled. it never sees what you wrote.</p></details>
     <details><summary>is my journal private?</summary><p>your journal is encrypted on its way to our servers and while it's stored there. we never sell it or use it for ads, and it's never used to train an ai model. you can lock it with face id or a fingerprint, export all of it whenever you like, or delete your account from inside the app.</p></details>
     <details><summary>does skriblio know where i am?</summary><p>only if you tap 'add location' after you save an entry. it then keeps just the name of your town or neighbourhood and a spot rounded to about a kilometre. the exact spot goes only to apple's or google's own map service, from your phone. it never asks on its own, and you can remove it from the entry.</p></details>
@@ -218,6 +231,13 @@
       <a href="support/">support</a>
       <a href="privacy/">privacy</a>
       <a href="terms/">terms</a>
+    </nav>
+    <nav aria-label="languages" id="lang">
+      <a href="./" lang="en" hreflang="en" aria-current="true">english</a>
+      <a href="de/" lang="de" hreflang="de">deutsch</a>
+      <a href="fr/" lang="fr" hreflang="fr">français</a>
+      <a href="es/" lang="es" hreflang="es">español</a>
+      <a href="it/" lang="it" hreflang="it">italiano</a>
     </nav>
     <p>skriblio is made by steady labs (pty) ltd.</p>
   </div>

@@ -4,14 +4,25 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});var to={"de":"/de/desktop/","fr":"/fr/desktop/","es":"/es/desktop/","it":"/it/desktop/"},s=localStorage.getItem(k),l=s||((navigator.languages&&navigator.languages[0])||navigator.language||"").slice(0,2).toLowerCase();if(to[l])location.replace(to[l]+location.search+location.hash)}catch(_){}})()</script>
 <title>skriblio for your computer</title>
 <meta name="description" content="the desktop companion puts skriblio on a mac or a windows computer. a slim panel slides out from the edge of your screen to journal in, and your memory tree is there too." />
 <link rel="canonical" href="https://skriblio.com/desktop/" />
+<link rel="alternate" hreflang="en" href="https://skriblio.com/desktop/" />
+<link rel="alternate" hreflang="de" href="https://skriblio.com/de/desktop/" />
+<link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/desktop/" />
+<link rel="alternate" hreflang="es" href="https://skriblio.com/es/desktop/" />
+<link rel="alternate" hreflang="it" href="https://skriblio.com/it/desktop/" />
+<link rel="alternate" hreflang="x-default" href="https://skriblio.com/desktop/" />
 <link rel="icon" href="../favicon.png?v=ned" type="image/png" sizes="32x32" />
 <link rel="apple-touch-icon" href="../assets/icon-180.png" />
 <meta name="p:domain_verify" content="b23deaed48404744cd5390a9a269fcb9" />
 <meta property="og:site_name" content="skriblio" />
-<meta property="og:locale" content="en" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="it_IT" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="skriblio for your computer" />
 <meta property="og:description" content="the desktop companion puts skriblio on a mac or a windows computer. a slim panel slides out from the edge of your screen to journal in, and your memory tree is there too." />
@@ -46,6 +57,7 @@
       <a href="../desktop/" aria-current="page">desktop companion</a>
       <a href="../whats-new/">what's new</a>
       <a href="../support/">support</a>
+      <a href="#lang">language</a>
     </nav>
   </div>
 </header>
@@ -60,7 +72,7 @@
       <a class="badge" id="get-mac" href="https://skriblio.com/mac/skriblio.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg><span>download for mac</span></a>
       <a class="badge" id="get-win" href="https://skriblio.com/windows/skriblio-setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg><span>download for windows</span></a>
     </div>
-    <p class="fine">this is version 1.2.0 for mac and windows. the mac version is signed and checked by apple, and the windows version is an early build that isn't signed yet.</p>
+    <p class="fine">this is version 1.3.0 for mac and windows. the mac version is signed and checked by apple, and the windows version is an early build that isn't signed yet.</p>
     
   </div>
   <!-- needs: desk-panel-hero.mp4 with a poster desk-panel-hero.jpg, 1600 by 1000, 6 to 8 seconds, silent, looping. a real mac desktop: the pointer reaches the right edge, the panel slides out, the banana jumps onto its foot. until it exists the banana's face stays here. -->
@@ -309,10 +321,9 @@
   var line = document.getElementById("desk-line");
   if (phone) { line.textContent = "open skriblio.com/desktop on your computer, and the download for it starts by itself. you can also pick your computer below."; return; }
   if (!win && !mac) { line.textContent = "skriblio runs on a mac or a windows computer. pick yours below."; return; }
-  var mine = win ? "windows" : "mac";
   if (mac) document.getElementById("steps-windows").hidden = true;
   document.getElementById(win ? "get-mac" : "get-win").classList.add("ghost");
-  line.textContent = "your download for " + mine + " is starting. if nothing happens, click 'download for " + mine + "'.";
+  line.textContent = win ? "your download for windows is starting. if nothing happens, click 'download for windows'." : "your download for mac is starting. if nothing happens, click 'download for mac'.";
   setTimeout(function () { location.href = win ? "https://skriblio.com/windows/skriblio-setup.exe" : "https://skriblio.com/mac/skriblio.dmg"; }, 900);
 })();
 </script>
@@ -326,6 +337,13 @@
       <a href="../support/">support</a>
       <a href="../privacy/">privacy</a>
       <a href="../terms/">terms</a>
+    </nav>
+    <nav aria-label="languages" id="lang">
+      <a href="../desktop/" lang="en" hreflang="en" aria-current="true">english</a>
+      <a href="../de/desktop/" lang="de" hreflang="de">deutsch</a>
+      <a href="../fr/desktop/" lang="fr" hreflang="fr">français</a>
+      <a href="../es/desktop/" lang="es" hreflang="es">español</a>
+      <a href="../it/desktop/" lang="it" hreflang="it">italiano</a>
     </nav>
     <p>skriblio is made by steady labs (pty) ltd.</p>
   </div>

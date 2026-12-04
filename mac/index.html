@@ -4,14 +4,25 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio for mac</title>
 <meta name="description" content="the desktop companion puts a journal panel at the edge of your mac screen, with your banana beside it and your memory tree inside. it connects to the phone app with a code." />
 <link rel="canonical" href="https://skriblio.com/mac/" />
+<link rel="alternate" hreflang="en" href="https://skriblio.com/mac/" />
+<link rel="alternate" hreflang="de" href="https://skriblio.com/de/mac/" />
+<link rel="alternate" hreflang="fr" href="https://skriblio.com/fr/mac/" />
+<link rel="alternate" hreflang="es" href="https://skriblio.com/es/mac/" />
+<link rel="alternate" hreflang="it" href="https://skriblio.com/it/mac/" />
+<link rel="alternate" hreflang="x-default" href="https://skriblio.com/mac/" />
 <link rel="icon" href="../favicon.png?v=ned" type="image/png" sizes="32x32" />
 <link rel="apple-touch-icon" href="../assets/icon-180.png" />
 <meta name="p:domain_verify" content="b23deaed48404744cd5390a9a269fcb9" />
 <meta property="og:site_name" content="skriblio" />
-<meta property="og:locale" content="en" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="it_IT" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="skriblio for mac" />
 <meta property="og:description" content="the desktop companion puts a journal panel at the edge of your mac screen, with your banana beside it and your memory tree inside. it connects to the phone app with a code." />
@@ -46,6 +57,7 @@
       <a href="../desktop/" aria-current="page">desktop companion</a>
       <a href="../whats-new/">what's new</a>
       <a href="../support/">support</a>
+      <a href="#lang">language</a>
     </nav>
   </div>
 </header>
@@ -57,7 +69,7 @@
     <h1 id="h">journal from the edge of your mac screen.</h1>
     <p class="hm-lead">push the pointer against the right edge of your screen and a slim panel slides out to journal in. what you journal there goes into the same journal as your phone.</p>
     <div class="badges"><a class="badge" href="https://skriblio.com/mac/skriblio.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg><span>download for mac</span></a></div>
-    <p class="fine">this is version 1.2.0.</p>
+    <p class="fine">this is version 1.3.0.</p>
     <p class="fine">it needs the phone app, and it keeps itself up to date. it's signed and checked by apple, so it opens like any other app.</p>
     
   </div>
@@ -218,6 +230,20 @@
   </div>
 </section>
 
+<section class="hm hm-sm" aria-labelledby="new-h">
+  <div class="hm-copy wide">
+    <h2 id="new-h">what's new in 1.3.0.</h2>
+    <ul class="hm-list plain">
+      <li><span>the companion speaks german, french, spanish and italian now, in the same language as your phone.</span></li>
+      <li><span>the tools are clearer: the flag game waits after each answer, a new best gets its moment, and breathing has a soft light to follow.</span></li>
+      <li><span>your banana walks with its feet on the ground and never slides.</span></li>
+      <li><span>'tree' shows your memory tree and your entries, with search and favourites, after touch id or your mac's password.</span></li>
+      <li><span>nothing you read is stored on your mac, and an entry you've hidden or blurred on your phone never shows there.</span></li>
+    </ul>
+    <p class="fine">every release is listed on the <a href="../whats-new/">what's new</a> page.</p>
+    <!-- needs: desk-panel-mac.jpg, 1600 by 1000 (shown at 800 by 500). the panel open at the right edge of a real macos desktop, made-up words on the paper. and desk-tree-mac.jpg, 760 by 1640 (shown at 380 by 820): the tree over the list, test account with made-up entries only. -->
+  </div>
+</section>
 
 <section class="hm hm-sm" aria-labelledby="day-h">
   <div class="hm-copy wide">
@@ -264,6 +290,13 @@
       <a href="../support/">support</a>
       <a href="../privacy/">privacy</a>
       <a href="../terms/">terms</a>
+    </nav>
+    <nav aria-label="languages" id="lang">
+      <a href="../mac/" lang="en" hreflang="en" aria-current="true">english</a>
+      <a href="../de/mac/" lang="de" hreflang="de">deutsch</a>
+      <a href="../fr/mac/" lang="fr" hreflang="fr">français</a>
+      <a href="../es/mac/" lang="es" hreflang="es">español</a>
+      <a href="../it/mac/" lang="it" hreflang="it">italiano</a>
     </nav>
     <p>skriblio is made by steady labs (pty) ltd.</p>
   </div>
