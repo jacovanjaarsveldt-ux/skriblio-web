@@ -1,19 +1,19 @@
 {
-  "version": "1.1.2",
-  "notes": "every banana walks at an even pace now, and there's a box in settings to send the team feedback.",
-  "pub_date": "2026-11-26T04:22:53Z",
+  "version": "1.2.0",
+  "notes": "a tool wheel for short breaks, plus small improvements and fixes.",
+  "pub_date": "2026-12-04T00:44:13Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmVjcDl0WlZnOVQ5cGE4cEJ2MTVHWno5Q1pjZ2dsb3dUdzlQUVY4d251WHMwVWlOajUzY0N5cmgrQXJjckZVdUtPTVFoZzVvV1ZWOWVpa25SU25lb0VaVnlkZDhwelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjY1ODgxCWZpbGU6U2tyaWJsaW8uYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yCmNBQ2M4TXlMV3d3UjVBN3dxU2xSeDNsZWFrbWtyNDBQU2lJVlJPWGtmamVyVTNEU0dnRy9GTWhMTE1DZkpTVER0MU1lU29jL3lZU25XMXZKemlBekF3PT0K",
-      "url": "https://skriblio.com/desk/1.1.2/Skriblio_1.1.2_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmVjcDl0WlZnOWY3R0J5SkJDKzIybm5TQ0doRlFhd01EUVZleEpXQkRLTGxkZkZGQlc0V3JrU0J3VkN6VjhvS0NmYjFjUHF6djRTbzdkbVQrZkZLSE5neXp2K3B2Z0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ0MzkxCWZpbGU6U2tyaWJsaW8uYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wClRxZWVxRGkvQXJDakdvbGsvM2xMYjEydDh6R0FRQUVYVkh0Ump5M083L3hxSVFXWE9hK2FaQjIwUHN5d3d6bThKVFlvYTFkMFJWSE9CNU95M2NnMkR3PT0K",
+      "url": "https://skriblio.com/desk/1.2.0/Skriblio_1.2.0_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmVjcDl0WlZnOVQ5cGE4cEJ2MTVHWno5Q1pjZ2dsb3dUdzlQUVY4d251WHMwVWlOajUzY0N5cmgrQXJjckZVdUtPTVFoZzVvV1ZWOWVpa25SU25lb0VaVnlkZDhwelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjY1ODgxCWZpbGU6U2tyaWJsaW8uYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yCmNBQ2M4TXlMV3d3UjVBN3dxU2xSeDNsZWFrbWtyNDBQU2lJVlJPWGtmamVyVTNEU0dnRy9GTWhMTE1DZkpTVER0MU1lU29jL3lZU25XMXZKemlBekF3PT0K",
-      "url": "https://skriblio.com/desk/1.1.2/Skriblio_1.1.2_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmVjcDl0WlZnOWY3R0J5SkJDKzIybm5TQ0doRlFhd01EUVZleEpXQkRLTGxkZkZGQlc0V3JrU0J3VkN6VjhvS0NmYjFjUHF6djRTbzdkbVQrZkZLSE5neXp2K3B2Z0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ0MzkxCWZpbGU6U2tyaWJsaW8uYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wClRxZWVxRGkvQXJDakdvbGsvM2xMYjEydDh6R0FRQUVYVkh0Ump5M083L3hxSVFXWE9hK2FaQjIwUHN5d3d6bThKVFlvYTFkMFJWSE9CNU95M2NnMkR3PT0K",
+      "url": "https://skriblio.com/desk/1.2.0/Skriblio_1.2.0_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmVjcDl0WlZnOWZXb0JGcXdrNkw3UWgzcFl4Y3NUMzBYUHlPcXN4YVFrSDdSM2c2amtIUFZsd2RUZVp6VURBYVluM1o3TkMyK3g5ZHlaSTBodmhqVnE0WUdFT2sxYXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjY2NDM2CWZpbGU6U2tyaWJsaW9fMS4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4yCmxqWnZHR3EyTVNRVnIwMFBiMkdEN3NvTlAyMjdZYi9hR0ovT1prMXo2M2ZPSzdMWG5TU1NxZHp4WUkrczNnQlBkRlo1dmhNRDh1TCtXbXB6dVpra0FnPT0K",
-      "url": "https://skriblio.com/desk/1.1.2/Skriblio_1.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmVjcDl0WlZnOWRsZkxmdnY4Qlc4V1NUTHMzajdpeERNQit2d0lpNEdSN0VEVkc0dWZYTTNCaGYvdzVWdElCd3hoTlpXWGcyMEdPdXd4OFNBVlJPaXRvTUhTUDZHSEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ0NDQxCWZpbGU6U2tyaWJsaW9fMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCktrK0xnZHdvK29hNzBzNWFQSFVQVXBNS1llRDdZMnU4TmdhNDg3OGpoT25PNUtxZGZhZ3ZsSWcyTmJZUGJ0ajZzeWI5ZS83bzY0dnlVaGJqSzV0VURRPT0K",
+      "url": "https://skriblio.com/desk/1.2.0/Skriblio_1.2.0_x64-setup.exe"
     }
   }
 }
