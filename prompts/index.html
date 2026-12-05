@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio prompts</title>
 <meta name="description" content="this page says what a prompt is in skriblio and where to find them. it also shows how they look inside the app." />
 <link rel="canonical" href="https://skriblio.com/prompts/" />
@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../site.css?v=site2618" />
+<link rel="stylesheet" href="../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -50,6 +50,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../"><img class="px" src="../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="language: english"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>english</span><b>en</b></summary>
+      <nav aria-label="languages">
+        <a href="../prompts/" lang="en" hreflang="en" aria-current="true">english</a>
+        <a href="../de/prompts/" lang="de" hreflang="de">deutsch</a>
+        <a href="../fr/prompts/" lang="fr" hreflang="fr">français</a>
+        <a href="../es/prompts/" lang="es" hreflang="es">español</a>
+        <a href="../it/prompts/" lang="it" hreflang="it">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="site">
       <a href="../">home</a>
@@ -57,7 +68,6 @@
       <a href="../desktop/">desktop companion</a>
       <a href="../whats-new/">what's new</a>
       <a href="../support/">support</a>
-      <a href="#lang">language</a>
     </nav>
   </div>
 </header>
@@ -148,6 +158,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"close";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

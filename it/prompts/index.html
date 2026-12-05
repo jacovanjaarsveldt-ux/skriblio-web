@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>gli spunti di skriblio</title>
 <meta name="description" content="questa pagina spiega cos'è uno spunto in skriblio, dove trovarli e come appaiono nell'app." />
 <link rel="canonical" href="https://skriblio.com/it/prompts/" />
@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../../site.css?v=site2618" />
+<link rel="stylesheet" href="../../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -50,6 +50,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../../"><img class="px" src="../../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="lingua: italiano"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>italiano</span><b>it</b></summary>
+      <nav aria-label="lingue">
+        <a href="../../prompts/" lang="en" hreflang="en">english</a>
+        <a href="../../de/prompts/" lang="de" hreflang="de">deutsch</a>
+        <a href="../../fr/prompts/" lang="fr" hreflang="fr">français</a>
+        <a href="../../es/prompts/" lang="es" hreflang="es">español</a>
+        <a href="../../it/prompts/" lang="it" hreflang="it" aria-current="true">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="sito">
       <a href="../../it/">home</a>
@@ -57,7 +68,6 @@
       <a href="../../it/desktop/">compagno da scrivania</a>
       <a href="../../whats-new/">novità</a>
       <a href="../../it/support/">aiuto</a>
-      <a href="#lang">lingua</a>
     </nav>
   </div>
 </header>
@@ -108,7 +118,7 @@
     <ul class="hm-list plain">
       <li><span>nella scheda «home», tocca il dado nella riga di scrittura e sopra il riquadro compare uno spunto veloce. puoi rispondere scrivendo, con una nota vocale o con una foto della tua giornata.</span></li>
       <li><span>«spunto» nel riquadro apre la raccolta di spunti. c'è un tema per quasi ogni tipo di giornata, come «in testa» o «e dopo», e una fila di spunti facili che richiedono un minuto ciascuno.</span></li>
-      <li><span>scegli anche quanto tempo hai, 2, 5 o 15 minuti, e lo spunto ti chiede di scrivere più o meno per quel tempo.</span></li>
+      <li><span>«quanto tempo hai?» regola la lunghezza: scegli 2, 5 o 15 minuti, e lo spunto ti chiede di scrivere più o meno per quel tempo.</span></li>
       <li><span>«vai più a fondo» raccoglie otto percorsi di sei o sette spunti, ognuno su un solo argomento, come dove finiscono i tuoi soldi o la casa della tua infanzia. rispondi in ordine, e l'ultimo ha qualche casella per quello che farai dopo. niente scade, quindi puoi rispondere a uno spunto adesso e al successivo la settimana prossima.</span></li>
       
     </ul>
@@ -133,7 +143,7 @@
       <a href="../../privacy/">privacy</a>
       <a href="../../terms/">termini</a>
     </nav>
-    <p>l'informativa sulla privacy, i termini e le novità sono solo in inglese.</p>
+    <p>l'informativa privacy, i termini e le novità sono solo in inglese.</p>
     <nav aria-label="lingue" id="lang">
       <a href="../../prompts/" lang="en" hreflang="en">english</a>
       <a href="../../de/prompts/" lang="de" hreflang="de">deutsch</a>
@@ -149,6 +159,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"chiudi";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

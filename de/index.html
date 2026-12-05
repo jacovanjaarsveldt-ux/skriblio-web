@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio, ein Tagebuch mit einer Banane darin</title>
-<meta name="description" content="Ein Tagebuch für iPhone und Android mit einer Banane darin. Schreib einen Eintrag, sprich ihn als Sprachnotiz ein oder halte einen Moment als Foto fest, häng deine liebsten Einträge an einen Erinnerungsbaum und lass dir von einer Banane Gesellschaft leisten." />
+<meta name="description" content="Ein Tagebuch mit einer Banane darin, für iPhone und Android. Schreib einen Eintrag, sprich ihn ein oder halte einen Moment als Foto fest." />
 <link rel="canonical" href="https://skriblio.com/de/" />
 <link rel="alternate" hreflang="en" href="https://skriblio.com/" />
 <link rel="alternate" hreflang="de" href="https://skriblio.com/de/" />
@@ -25,7 +25,7 @@
 <meta property="og:locale:alternate" content="it_IT" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="skriblio, ein Tagebuch mit einer Banane darin" />
-<meta property="og:description" content="Ein Tagebuch für iPhone und Android mit einer Banane darin. Schreib einen Eintrag, sprich ihn als Sprachnotiz ein oder halte einen Moment als Foto fest, häng deine liebsten Einträge an einen Erinnerungsbaum und lass dir von einer Banane Gesellschaft leisten." />
+<meta property="og:description" content="Ein Tagebuch mit einer Banane darin, für iPhone und Android. Schreib einen Eintrag, sprich ihn ein oder halte einen Moment als Foto fest." />
 <meta property="og:url" content="https://skriblio.com/de/" />
 <meta property="og:image" content="https://skriblio.com/assets/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -33,7 +33,7 @@
 <meta property="og:image:alt" content="Ein Tagebuch mit einer Banane darin. ned ist eine runde Banane auf cremefarbenem Grund." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="skriblio, ein Tagebuch mit einer Banane darin" />
-<meta name="twitter:description" content="Ein Tagebuch für iPhone und Android mit einer Banane darin. Schreib einen Eintrag, sprich ihn als Sprachnotiz ein oder halte einen Moment als Foto fest, häng deine liebsten Einträge an einen Erinnerungsbaum und lass dir von einer Banane Gesellschaft leisten." />
+<meta name="twitter:description" content="Ein Tagebuch mit einer Banane darin, für iPhone und Android. Schreib einen Eintrag, sprich ihn ein oder halte einen Moment als Foto fest." />
 <meta name="twitter:image" content="https://skriblio.com/assets/og.png" />
 <meta name="twitter:image:alt" content="Ein Tagebuch mit einer Banane darin. ned ist eine runde Banane auf cremefarbenem Grund." />
 <meta name="theme-color" content="#F6EBD2" />
@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../site.css?v=site2618" />
+<link rel="stylesheet" href="../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -50,6 +50,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../"><img class="px" src="../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="Sprache: deutsch"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>deutsch</span><b>de</b></summary>
+      <nav aria-label="Sprachen">
+        <a href="../" lang="en" hreflang="en">english</a>
+        <a href="../de/" lang="de" hreflang="de" aria-current="true">deutsch</a>
+        <a href="../fr/" lang="fr" hreflang="fr">français</a>
+        <a href="../es/" lang="es" hreflang="es">español</a>
+        <a href="../it/" lang="it" hreflang="it">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
     <nav class="main" id="nav" aria-label="Website">
       <a href="../de/" aria-current="page">Start</a>
@@ -57,7 +68,6 @@
       <a href="../de/desktop/">Desktop-Begleiter</a>
       <a href="../whats-new/">Neuigkeiten</a>
       <a href="../de/support/">Hilfe</a>
-      <a href="#lang">Sprache</a>
     </nav>
   </div>
 </header>
@@ -158,7 +168,7 @@
     <h2 id="gallery-h">Alles an einem Ort.</h2>
     <p class="hm-lead">Der Tab „Rückblick“ hat einen Schalter mit drei Ansichten: eine Liste, deinen Baum und eine Galerie. Die Galerie zeigt deine Fotos, Sprachnotizen und Kritzeleien zusammen, jedes mit einem kleinen Favoritenknopf. Tippe darauf, um es an deinen Baum zu hängen, und nochmal, um es wieder abzunehmen. Zieh am Rand, um zu einem Monat zu springen.</p>
   </div>
-  <figure class="pf"><span class="pf-bezel"><img src="../img/product/125/gallery.jpg?v=130" alt="Die Galerie unter „Rückblick“ zeigt fünf Fotos unter „december 2026“. Jedes Foto hat oben in der Ecke einen kleinen Favoritenknopf, und drei davon sind ausgefüllt. Über dem Raster ist der Schalter für Liste, Baum und Galerie, und neben den Knöpfen für Foto, Sprache und Kritzelei sitzt der Schalter „map“." width="330" height="717" loading="lazy" decoding="async" /></span></figure>
+  <figure class="pf"><span class="pf-bezel"><img src="../img/product/125/gallery.jpg?v=130" alt="Die Galerie unter „Rückblick“ zeigt fünf Fotos unter „december 2026“. Jedes Foto hat oben in der Ecke einen kleinen Favoritenknopf, und drei davon sind ausgefüllt. Über dem Raster ist der Schalter für Liste, Baum und Galerie, und neben den Knöpfen für Foto, Sprachnotiz und Kritzelei sitzt der Schalter „map“." width="330" height="717" loading="lazy" decoding="async" /></span></figure>
 </section>
 
 <section class="hm hm-sm" id="letter" aria-labelledby="letter-h">
@@ -176,12 +186,11 @@
   </div>
 </section>
 
-<section class="hm hm-split flip" id="extra" aria-labelledby="extra-h">
-  <div class="hm-copy">
+<section class="hm hm-sm" id="extra" aria-labelledby="extra-h">
+  <div class="hm-copy hm-center">
     <h2 id="extra-h">Eine Kleinigkeit nach dem Speichern.</h2>
-    <p class="hm-lead">Wenn du einen Eintrag speicherst, fragt skriblio, wie dein Tag war. Danach kommt eine Kleinigkeit: ein Wort oder ein Fakt, mit einem Spiel, wenn du magst, und „Fertig“, wenn nicht. Es gibt fünf Spiele, und spielen kannst du erst, wenn du an dem Tag geschrieben hast.</p>
+    <p class="hm-lead">Wenn du einen Eintrag speicherst, fragt skriblio, wie dein Tag war. Danach kommt eine Kleinigkeit, an einem Tag ein Wort und am nächsten ein Fakt, mit einem Spiel, wenn du magst. Es gibt sieben Spiele, und spielen kannst du erst, wenn du an dem Tag geschrieben hast.</p>
   </div>
-  <figure class="pf"><span class="pf-bezel"><img src="../img/product/125/games.jpg?v=130" alt="Eine Runde Galgenmännchen. Über den Lücken und Buchstaben stehen sechs Bananen als Leben, und unten steht „not now“." width="330" height="717" loading="lazy" decoding="async" /></span></figure>
 </section>
 
 <section class="hm hm-split" id="school" aria-labelledby="school-h">
@@ -213,7 +222,7 @@
   <div class="faq hm-faq" aria-label="Häufig gefragt">
     <details><summary>Muss ich jeden Tag schreiben?</summary><p>Musst du nicht. Ein stiller Tag ist in Ordnung, und es gibt keine Serie, die du verlieren kannst. Deine Banane wird nach ein paar stillen Tagen nur etwas unruhig.</p></details>
     <details><summary>Was ist ein Impuls?</summary><p>Ein Impuls ist ein kurzer Satz, der dir den Anfang abnimmt, wenn du nicht weißt, worüber du schreiben sollst. Der Würfel in der Schreibzeile gibt dir einen schnellen, und „Impuls“ auf der Karte öffnet die Sammlung mit mehr. <a href="prompts/">So sehen sie aus.</a></p></details>
-    <details><summary>Brauche ich ein Notizbuch?</summary><p>Brauchst du nicht. Ein geschriebener Eintrag, eine Sprachnotiz oder ein Foto von einem Moment zählt genauso. Wenn du ein Notizbuch führst, passt skriblio auch dazu, mit Impulsen und Arten zu schreiben fürs Papier.</p></details>
+    <details><summary>Brauche ich ein Notizbuch?</summary><p>Brauchst du nicht. Ein geschriebener Eintrag, eine Sprachnotiz oder ein Foto von einem Moment zählt genauso. Wenn du ein Notizbuch führst, passt skriblio auch dazu, mit Impulsen und Formaten, die auf Papier genauso gehen.</p></details>
     <details><summary>Was weiß die Banane über mich?</summary><p>An welchen Tagen du geschrieben hast. Was du geschrieben hast, sieht sie nie.</p></details>
     <details><summary>Ist mein Tagebuch privat?</summary><p>Dein Tagebuch wird verschlüsselt an unsere Server übertragen und dort verschlüsselt gespeichert. Wir verkaufen es nie, nutzen es nie für Werbung, und es wird nie zum Trainieren eines KI-Modells verwendet. Du kannst es mit Face ID oder Fingerabdruck sperren, jederzeit alles exportieren oder dein Konto in der App löschen.</p></details>
     <details><summary>Weiß skriblio, wo ich bin?</summary><p>Nur wenn du nach dem Speichern eines Eintrags auf „Ort hinzufügen“ tippst. Dann behält der Eintrag nur den Namen deiner Stadt oder deines Viertels und einen Punkt, der auf etwa einen Kilometer gerundet ist. Der genaue Punkt geht nur von deinem Handy an den Kartendienst von Apple oder Google. Von selbst fragt skriblio nie danach, und du kannst den Ort wieder vom Eintrag entfernen.</p></details>
@@ -248,6 +257,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"Menü":"Schließen";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="Menü";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

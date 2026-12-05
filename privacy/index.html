@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio, privacy</title>
 <meta name="description" content="what skriblio collects, why, where it goes, how long it stays, and what you can do about it." />
 <link rel="canonical" href="https://skriblio.com/privacy/" />
@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../site.css?v=site2618" />
+<link rel="stylesheet" href="../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -40,6 +40,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../"><img class="px" src="../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="language: english"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>english</span><b>en</b></summary>
+      <nav aria-label="languages">
+        <a href="../" lang="en" hreflang="en" aria-current="true">english</a>
+        <a href="../de/" lang="de" hreflang="de">deutsch</a>
+        <a href="../fr/" lang="fr" hreflang="fr">français</a>
+        <a href="../es/" lang="es" hreflang="es">español</a>
+        <a href="../it/" lang="it" hreflang="it">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="site">
       <a href="../">home</a>
@@ -47,7 +58,6 @@
       <a href="../desktop/">desktop companion</a>
       <a href="../whats-new/">what's new</a>
       <a href="../support/">support</a>
-      <a href="#lang">language</a>
     </nav>
   </div>
 </header>
@@ -55,7 +65,7 @@
 <article class="legal">
   <svg class="peel" viewBox="0 0 8 8" aria-hidden="true"><rect x="3" y="0" width="1" height="1" fill="#14110B"/><rect x="2" y="1" width="1" height="2" fill="#F2C230"/><rect x="3" y="1" width="2" height="1" fill="#F2C230"/><rect x="1" y="3" width="1" height="2" fill="#F2C230"/><rect x="2" y="3" width="2" height="1" fill="#D9A400"/><rect x="1" y="5" width="2" height="1" fill="#F2C230"/><rect x="2" y="6" width="3" height="1" fill="#F2C230"/><rect x="4" y="5" width="2" height="1" fill="#F2C230"/><rect x="5" y="4" width="1" height="1" fill="#F2C230"/><rect x="3" y="7" width="1" height="1" fill="#14110B"/></svg>
 <h1>privacy notice</h1>
-<p>Last updated 2 December 2026. Published at <a href="https://skriblio.com/privacy">skriblio.com/privacy</a>.</p>
+<p>Last updated 5 December 2026. Published at <a href="https://skriblio.com/privacy">skriblio.com/privacy</a>.</p>
 <p>Skriblio is made by STEADY LABS (PTY) LTD, registration 2026/086606/07 ("we"). Questions and requests, including anything for our Information Officer, go to <a href="mailto:info@skriblio.com">info@skriblio.com</a> and a person answers.</p>
 <p><strong>The short version.</strong> Your journal is encrypted on its way to our servers and while it's stored there. We never sell it or use it for advertising, and it is never used to train AI. A friend sees your banana, your first name and if you journaled today, and only the pages you write for them. You can lock your memories with Face ID or a fingerprint, export everything at any time, and deleting your account deletes your journal.</p>
 <p>This notice says what we collect, why, where it goes, how long we keep it, and what you can do about it. It is written to match what the app actually does. When the app changes, this changes with it, and the date at the top moves.</p>
@@ -63,6 +73,7 @@
 <p>Age. You must be 16 or older to create an account. If we learn that someone under 16 has an account, we delete it. People aged 16 and 17 get the same defaults as everyone: their pages are private, there are no advertisements, and nothing about them is profiled or used to choose what they see.</p>
 <h2>What we collect and why</h2>
 <p><strong>Your account.</strong> Your email address, to sign you in with a one time code, Sign in with Apple, or Google, and to reach you about your account. We do not store a password. Apple may give us a private relay address instead of your real one. Google gives us the address and the name on that Google account, and we keep both with your sign in.</p>
+<p><strong>Your language.</strong> From version 1.3.1. The app stores the language it speaks on your phone (English, German, French, Spanish or Italian) with your account on our servers, so that notifications and the desktop companion use the same language. Analytics also records which of the five languages the app is in and whether it followed your phone or you chose it, never anything you wrote.</p>
 <p><strong>Your journal.</strong> The text you write, photographs you attach, drawings you make, voice notes you record, the date and time of each entry, an optional rating, an optional title, and which of them you added to your favourites. This is the product. We store it so it is there when you open skriblio again and so you can search it. When you search your journal, the words you search for go to our server to find the pages; we don't keep them, apart from the server's own request logs, which are deleted within 7 days. If you connect a computer, a page you type there is part of the same journal, and we store the computer's name so you can tell your connected computers apart. An unsaved draft stays on that computer until you save or throw it away. What a connected computer can read from your journal is under "Your journal on a connected computer" below.</p>
 <p><strong>A place on an entry.</strong> From version 1.2.5. Skriblio asks for your location only when you tap "add location" on an entry, only while the app is open, and never in the background. Each tap is a new yes: nothing is added on its own. Your phone's own place lookup, Apple's on an iPhone and Google's on Android, turns your exact position into the name of a neighbourhood or town. The exact position goes only to that service, from your phone, once for each tap. Skriblio never receives it. What we keep with the entry is that name and the position rounded to about a kilometre, never a street or an address. If your phone has no place lookup or it gives no answer, the entry keeps the rounded position with no name, and the phone may later send that rounded position, not the exact one, to the same service to try again for the name. While you are offline, or before the entry has reached us, the place waits on your phone for up to 14 days. The place shows on that entry and on the map in memories. It does not go to the desktop companion, a widget, a friend or analytics, and it is not part of a page you send to a friend. Tap the place on the entry to remove it, and it is deleted. It is also deleted when the entry is deleted for good, and when you delete your account. Your export includes it. On Android the app can only ask for an approximate location.</p>
 <p><strong>A letter to yourself.</strong> From version 1.2.5. A letter you write to open on a later day is stored on our servers like any other entry, and the same rules about who may read an entry apply to it. Until the day and time you chose, the app shows none of it: not in memories, search, widgets or on a connected computer, and your export lists only the day it will open, without its words. Nobody can open a letter early, including you. On the day, your phone shows you one notification, made by the phone itself and holding no words from the letter, and the letter becomes an ordinary entry. We keep the day it opens with the entry. The exact time you chose is kept only on the phone that sealed it, so another phone of yours opens it at 09:00 your time on that day. A connected computer may keep a letter hidden until the end of its opening day. You can delete a waiting letter without opening it, and it is deleted for good, not moved to recently deleted. Deleting your account deletes it.</p>
@@ -128,6 +139,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"close";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

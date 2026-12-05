@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio, un journal avec une banane dedans</title>
-<meta name="description" content="un journal pour iphone et android avec une banane dedans. écris une entrée, dis-la dans une note vocale ou ajoute les photos des moments de ta vie, accroche tes favoris à un arbre à souvenirs et garde une banane pour compagnie." />
+<meta name="description" content="un journal avec une banane dedans, pour iphone et android. écris, dis-le en note vocale ou ajoute les photos de tes moments, et garde tes favoris sur un arbre." />
 <link rel="canonical" href="https://skriblio.com/fr/" />
 <link rel="alternate" hreflang="en" href="https://skriblio.com/" />
 <link rel="alternate" hreflang="de" href="https://skriblio.com/de/" />
@@ -25,7 +25,7 @@
 <meta property="og:locale:alternate" content="it_IT" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="skriblio, un journal avec une banane dedans" />
-<meta property="og:description" content="un journal pour iphone et android avec une banane dedans. écris une entrée, dis-la dans une note vocale ou ajoute les photos des moments de ta vie, accroche tes favoris à un arbre à souvenirs et garde une banane pour compagnie." />
+<meta property="og:description" content="un journal avec une banane dedans, pour iphone et android. écris, dis-le en note vocale ou ajoute les photos de tes moments, et garde tes favoris sur un arbre." />
 <meta property="og:url" content="https://skriblio.com/fr/" />
 <meta property="og:image" content="https://skriblio.com/assets/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -33,7 +33,7 @@
 <meta property="og:image:alt" content="un journal avec une banane dedans. ned est une banane toute ronde sur fond crème." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="skriblio, un journal avec une banane dedans" />
-<meta name="twitter:description" content="un journal pour iphone et android avec une banane dedans. écris une entrée, dis-la dans une note vocale ou ajoute les photos des moments de ta vie, accroche tes favoris à un arbre à souvenirs et garde une banane pour compagnie." />
+<meta name="twitter:description" content="un journal avec une banane dedans, pour iphone et android. écris, dis-le en note vocale ou ajoute les photos de tes moments, et garde tes favoris sur un arbre." />
 <meta name="twitter:image" content="https://skriblio.com/assets/og.png" />
 <meta name="twitter:image:alt" content="un journal avec une banane dedans. ned est une banane toute ronde sur fond crème." />
 <meta name="theme-color" content="#F6EBD2" />
@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../site.css?v=site2618" />
+<link rel="stylesheet" href="../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -50,6 +50,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../"><img class="px" src="../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="langue: français"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>français</span><b>fr</b></summary>
+      <nav aria-label="langues">
+        <a href="../" lang="en" hreflang="en">english</a>
+        <a href="../de/" lang="de" hreflang="de">deutsch</a>
+        <a href="../fr/" lang="fr" hreflang="fr" aria-current="true">français</a>
+        <a href="../es/" lang="es" hreflang="es">español</a>
+        <a href="../it/" lang="it" hreflang="it">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="site">
       <a href="../fr/" aria-current="page">accueil</a>
@@ -57,7 +68,6 @@
       <a href="../fr/desktop/">compagnon de bureau</a>
       <a href="../whats-new/">nouveautés</a>
       <a href="../fr/support/">aide</a>
-      <a href="#lang">langue</a>
     </nav>
   </div>
 </header>
@@ -85,7 +95,7 @@
     <h2 id="ways-h">trois façons d’écrire.</h2>
     <p class="hm-lead">tu peux écrire une entrée au clavier, la dire à voix haute dans une note vocale ou ajouter la photo d’un moment de ta journée. les trois vont dans le même journal, et une entrée écrite sur ton téléphone se range à côté d’une entrée écrite sur ton ordinateur.</p>
     <p class="hm-lead">si tu tiens un carnet papier, skriblio est aussi fait pour toi, avec des idées d’écriture et des façons d’écrire à essayer sur la page. tu peux aussi photographier une page de ton carnet, et skriblio convertit l’écriture en texte dans lequel tu peux chercher.</p>
-    <p class="hm-lead">si tu as déjà écrit dans ton carnet aujourd’hui, tu peux toucher « j’ai écrit sur papier », et skriblio note la journée sans rien envoyer. il te demande de confirmer, donc un geste de travers ne change rien.</p>
+    <p class="hm-lead">si tu as déjà écrit dans ton carnet aujourd’hui, tu peux toucher « j’ai écrit sur papier », et skriblio note la journée sans rien envoyer. il te demande de confirmer, donc rien ne change si tu le touches par erreur.</p>
   </div>
   <figure class="pf"><span class="pf-bezel"><img src="../img/product/home-ways.jpg?v=131" alt="l’écran « three ways to journal » du premier lancement. trois lignes donnent les trois façons d’écrire, dans l’ordre : écrire au clavier sur ton téléphone, enregistrer une entrée à voix haute et prendre en photo un moment de ta journée. la banane se tient à droite, au-dessus d’un bouton « next »." width="330" height="718" loading="lazy" decoding="async" /></span></figure>
 </section>
@@ -172,16 +182,15 @@
 <section class="hm hm-sm" id="place" aria-labelledby="place-h">
   <div class="hm-copy hm-center">
     <h2 id="place-h">ajoute le lieu, si tu veux.</h2>
-    <p class="hm-lead">après avoir enregistré une entrée, tu peux toucher « ajouter le lieu », et l’entrée garde le nom de ta ville ou de ton quartier. ça n’arrive que si tu le touches, et tu peux retirer le lieu de l’entrée ensuite. dans la galerie, le bouton « carte » montre les lieux que tu as ajoutés.</p>
+    <p class="hm-lead">après avoir enregistré une entrée, tu peux toucher « ajouter le lieu », et l’entrée garde le nom de ta ville ou de ton quartier. ça n’arrive que si tu touches ce bouton, et tu peux retirer le lieu de l’entrée ensuite. dans la galerie, le bouton « carte » montre les lieux que tu as ajoutés.</p>
   </div>
 </section>
 
-<section class="hm hm-split flip" id="extra" aria-labelledby="extra-h">
-  <div class="hm-copy">
+<section class="hm hm-sm" id="extra" aria-labelledby="extra-h">
+  <div class="hm-copy hm-center">
     <h2 id="extra-h">un petit plus après l’enregistrement.</h2>
-    <p class="hm-lead">quand tu enregistres une entrée, skriblio te demande comment était ta journée. ensuite arrive un petit plus : un mot ou une info, avec un jeu si tu en as envie, et « terminé » sinon. il y a cinq jeux, et tu ne peux y jouer que les jours où tu as écrit.</p>
+    <p class="hm-lead">quand tu enregistres une entrée, skriblio te demande comment était ta journée. ensuite arrive un petit plus : un mot un jour, une info le lendemain, avec un jeu si tu en as envie, et « terminé » sinon. il y a sept jeux, et tu ne peux y jouer que les jours où tu as écrit.</p>
   </div>
-  <figure class="pf"><span class="pf-bezel"><img src="../img/product/125/games.jpg?v=130" alt="une partie de pendu. six bananes servent de vies au-dessus des cases vides et des lettres, et « not now » est en bas." width="330" height="717" loading="lazy" decoding="async" /></span></figure>
 </section>
 
 <section class="hm hm-split" id="school" aria-labelledby="school-h">
@@ -248,6 +257,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"fermer";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

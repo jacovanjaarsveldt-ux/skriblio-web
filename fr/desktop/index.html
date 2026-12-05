@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio pour ton ordinateur</title>
-<meta name="description" content="le compagnon de bureau installe skriblio sur un mac ou un ordinateur windows. un panneau étroit sort du bord de ton écran pour que tu y écrives, et ton arbre à souvenirs s’y trouve aussi." />
+<meta name="description" content="le compagnon de bureau installe skriblio sur un mac ou un ordinateur windows, avec un panneau pour écrire au bord de ton écran et ton arbre à souvenirs." />
 <link rel="canonical" href="https://skriblio.com/fr/desktop/" />
 <link rel="alternate" hreflang="en" href="https://skriblio.com/desktop/" />
 <link rel="alternate" hreflang="de" href="https://skriblio.com/de/desktop/" />
@@ -25,7 +25,7 @@
 <meta property="og:locale:alternate" content="it_IT" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="skriblio pour ton ordinateur" />
-<meta property="og:description" content="le compagnon de bureau installe skriblio sur un mac ou un ordinateur windows. un panneau étroit sort du bord de ton écran pour que tu y écrives, et ton arbre à souvenirs s’y trouve aussi." />
+<meta property="og:description" content="le compagnon de bureau installe skriblio sur un mac ou un ordinateur windows, avec un panneau pour écrire au bord de ton écran et ton arbre à souvenirs." />
 <meta property="og:url" content="https://skriblio.com/fr/desktop/" />
 <meta property="og:image" content="https://skriblio.com/assets/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -33,7 +33,7 @@
 <meta property="og:image:alt" content="un journal avec une banane dedans. ned est une banane toute ronde sur fond crème." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="skriblio pour ton ordinateur" />
-<meta name="twitter:description" content="le compagnon de bureau installe skriblio sur un mac ou un ordinateur windows. un panneau étroit sort du bord de ton écran pour que tu y écrives, et ton arbre à souvenirs s’y trouve aussi." />
+<meta name="twitter:description" content="le compagnon de bureau installe skriblio sur un mac ou un ordinateur windows, avec un panneau pour écrire au bord de ton écran et ton arbre à souvenirs." />
 <meta name="twitter:image" content="https://skriblio.com/assets/og.png" />
 <meta name="twitter:image:alt" content="un journal avec une banane dedans. ned est une banane toute ronde sur fond crème." />
 <meta name="theme-color" content="#F6EBD2" />
@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../../site.css?v=site2618" />
+<link rel="stylesheet" href="../../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -50,6 +50,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../../"><img class="px" src="../../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="langue: français"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>français</span><b>fr</b></summary>
+      <nav aria-label="langues">
+        <a href="../../desktop/" lang="en" hreflang="en">english</a>
+        <a href="../../de/desktop/" lang="de" hreflang="de">deutsch</a>
+        <a href="../../fr/desktop/" lang="fr" hreflang="fr" aria-current="true">français</a>
+        <a href="../../es/desktop/" lang="es" hreflang="es">español</a>
+        <a href="../../it/desktop/" lang="it" hreflang="it">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="site">
       <a href="../../fr/">accueil</a>
@@ -57,7 +68,6 @@
       <a href="../../fr/desktop/" aria-current="page">compagnon de bureau</a>
       <a href="../../whats-new/">nouveautés</a>
       <a href="../../fr/support/">aide</a>
-      <a href="#lang">langue</a>
     </nav>
   </div>
 </header>
@@ -354,6 +364,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"fermer";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

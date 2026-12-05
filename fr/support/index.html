@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>aide skriblio</title>
-<meta name="description" content="comment annuler ton abonnement, demander un remboursement, exporter ton journal, utiliser ton arbre à souvenirs ou supprimer ton compte, et comment joindre une vraie personne." />
+<meta name="description" content="comment annuler ton abonnement, demander un remboursement, exporter ton journal ou supprimer ton compte, et comment joindre une vraie personne." />
 <link rel="canonical" href="https://skriblio.com/fr/support/" />
 <link rel="alternate" hreflang="en" href="https://skriblio.com/support/" />
 <link rel="alternate" hreflang="de" href="https://skriblio.com/de/support/" />
@@ -25,7 +25,7 @@
 <meta property="og:locale:alternate" content="it_IT" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="aide skriblio" />
-<meta property="og:description" content="comment annuler ton abonnement, demander un remboursement, exporter ton journal, utiliser ton arbre à souvenirs ou supprimer ton compte, et comment joindre une vraie personne." />
+<meta property="og:description" content="comment annuler ton abonnement, demander un remboursement, exporter ton journal ou supprimer ton compte, et comment joindre une vraie personne." />
 <meta property="og:url" content="https://skriblio.com/fr/support/" />
 <meta property="og:image" content="https://skriblio.com/assets/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -33,7 +33,7 @@
 <meta property="og:image:alt" content="un journal avec une banane dedans. ned est une banane toute ronde sur fond crème." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="aide skriblio" />
-<meta name="twitter:description" content="comment annuler ton abonnement, demander un remboursement, exporter ton journal, utiliser ton arbre à souvenirs ou supprimer ton compte, et comment joindre une vraie personne." />
+<meta name="twitter:description" content="comment annuler ton abonnement, demander un remboursement, exporter ton journal ou supprimer ton compte, et comment joindre une vraie personne." />
 <meta name="twitter:image" content="https://skriblio.com/assets/og.png" />
 <meta name="twitter:image:alt" content="un journal avec une banane dedans. ned est une banane toute ronde sur fond crème." />
 <meta name="theme-color" content="#F6EBD2" />
@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../../site.css?v=site2618" />
+<link rel="stylesheet" href="../../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -50,6 +50,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../../"><img class="px" src="../../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="langue: français"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>français</span><b>fr</b></summary>
+      <nav aria-label="langues">
+        <a href="../../support/" lang="en" hreflang="en">english</a>
+        <a href="../../de/support/" lang="de" hreflang="de">deutsch</a>
+        <a href="../../fr/support/" lang="fr" hreflang="fr" aria-current="true">français</a>
+        <a href="../../es/support/" lang="es" hreflang="es">español</a>
+        <a href="../../it/support/" lang="it" hreflang="it">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="site">
       <a href="../../fr/">accueil</a>
@@ -57,7 +68,6 @@
       <a href="../../fr/desktop/">compagnon de bureau</a>
       <a href="../../whats-new/">nouveautés</a>
       <a href="../../fr/support/" aria-current="page">aide</a>
-      <a href="#lang">langue</a>
     </nav>
   </div>
 </header>
@@ -71,7 +81,7 @@
 </section>
 <section class="hm hm-sm hm-end" aria-label="questions et réponses">
   <div class="faq hm-faq">
-    <details><summary>comment annuler mon abonnement</summary><p>l’abonnement passe par apple ou google, donc c’est chez eux que tu l’annules. sur un iphone, ouvre réglages, touche ton nom, puis « abonnements » et skriblio. sur android, ouvre le play store, touche ton profil, puis « paiements et abonnements ». tu peux aussi ouvrir « abonnement » dans l’onglet « toi » et toucher « gérer l’abonnement ». après l’annulation, ton abonnement reste actif jusqu’à la fin de la période déjà payée. si tu annules au moins un jour avant la fin des deux semaines gratuites, tu ne paies rien.</p></details>
+    <details><summary>comment annuler mon abonnement</summary><p>l’abonnement passe par apple ou google, donc c’est chez eux que tu l’annules. sur un iphone, ouvre les réglages, touche ton nom, puis « abonnements » et skriblio. sur android, ouvre le play store, touche ton profil, puis « paiements et abonnements ». tu peux aussi ouvrir « abonnement » dans l’onglet « toi » et toucher « gérer l’abonnement ». après l’annulation, ton abonnement reste actif jusqu’à la fin de la période déjà payée. si tu annules au moins un jour avant la fin des deux semaines gratuites, tu ne paies rien.</p></details>
     <details><summary>comment demander un remboursement</summary><p>les remboursements passent aussi par apple ou google. sur un iphone, va sur reportaproblem.apple.com et connecte-toi avec le même compte apple. sur android, ouvre le play store, touche ton profil, puis « paiements et abonnements », choisis la commande et demande un remboursement. nous ne voyons pas ta carte et nous ne pouvons pas déplacer d’argent, donc nous ne pouvons pas le faire à ta place.</p></details>
     <details><summary>le prix, et comment marchent les semaines gratuites</summary><p>choisis une formule dans l’app, et les deux premières semaines sont gratuites : rien n’est prélevé avant leur fin. ensuite, il y a une formule annuelle et une formule mensuelle, et le prix affiché avant le paiement dépend de ton pays. l’abonnement se renouvelle automatiquement jusqu’à ce que tu l’annules. si tu annules au moins un jour avant la fin des deux semaines, tu ne paies rien.</p></details>
     <details><summary>ce que devient mon journal si mon abonnement s’arrête</summary><p>tes entrées restent où elles sont, et tu peux toujours tout exporter ou tout supprimer sans abonnement. pour écrire de nouveau, choisis une formule dans l’app.</p></details>
@@ -84,13 +94,13 @@
     <details><summary>envoyer un avis</summary><p>ouvre « réglages » dans l’onglet « toi » et touche « envoyer un avis ». depuis l’app, l’envoi contient ce que tu écris et ta version de skriblio. il contient aussi la ligne sur ce que tu faisais, si tu l’as remplie, ton compte, et le type de ton téléphone, iphone ou android. seule l’équipe de skriblio peut le lire, ce n’est jamais une entrée, et il ne contient jamais rien de ce que tu as écrit dans ton journal.</p></details>
     <details><summary>ton arbre à souvenirs</summary><p>c’est la vue « arbre » de l’onglet « souvenirs », et c’est elle qui s’affiche quand tu ouvres l’onglet. l’arbre est d’abord une jeune pousse, et il grandit à chaque favori. mets une entrée en favori dans la liste ou dans la galerie, et elle s’accroche à l’arbre sous la forme d’une seule carte avec tout son contenu. le bouton rond dans le coin ouvre l’arbre en plein écran. fais glisser pour le faire tourner, fais défiler vers le bas pour remonter les mois, et écarte deux doigts pour zoomer. si tu retires une entrée des favoris, elle quitte l’arbre mais reste dans tes souvenirs.</p></details>
     <details><summary>le texte tiré de mon écriture est faux</summary><p>ouvre l’entrée, touche « l’écriture en texte » sous la photo, puis « modifier », et corrige le mot. ton téléphone retient la correction pour l’entrée suivante, et la photo reste exactement comme tu l’as prise. pour une note vocale, touche le petit crayon à côté de son texte.</p></details>
-    <details><summary>transcrire une note vocale</summary><p>ouvre l’entrée dans tes souvenirs, touche « transcrire » sous la note vocale. le téléphone s’en charge tout seul, sans envoyer l’enregistrement nulle part. sur android, il faut android 13 ou une version plus récente et le pack de reconnaissance vocale du téléphone pour ta langue, sinon la note reste un enregistrement.</p></details>
+    <details><summary>transcrire une note vocale</summary><p>ouvre l’entrée dans tes souvenirs et touche « transcrire » sous la note vocale. le téléphone s’en charge tout seul, sans envoyer l’enregistrement nulle part. sur android, il faut android 13 ou une version plus récente et le pack de reconnaissance vocale du téléphone pour ta langue, sinon la note reste un enregistrement.</p></details>
     <details><summary>face id</summary><p>active « verrouillage face id » dans « réglages », dans l’onglet « toi ». tes souvenirs et tes entrées demandent alors face id ou ton code, tandis que l’accueil et ta banane restent accessibles. sur android, le réglage s’appelle « verrouillage par empreinte » et utilise ton empreinte ou le verrouillage de ton écran. il est désactivé tant que tu ne l’actives pas, et il ne protège que skriblio sur ce téléphone. tant qu’il est activé, le widget de ton arbre ne montre rien de ton journal.</p></details>
     <details><summary>tenir un journal avec un ami</summary><p>ouvre l’onglet « amis », touche « inviter un ami » et envoie le lien. il ouvre un journal à deux, avec une idée d’écriture par semaine. chacun écrit sa réponse, et tu lis celle de l’autre une fois que la tienne est écrite. un ami qui ne connaît pas encore skriblio crée un compte et choisit une formule, puis touche le lien de nouveau. tu peux tenir un journal à deux avec trois amis au maximum. un ami voit ta banane, ton prénom, si tu as écrit aujourd’hui et les pages écrites ensemble. rien d’autre de ton journal n’est partagé. touche la banane d’un ami pour ouvrir sa page, où tu peux arrêter le journal à deux, bloquer cet ami ou le signaler.</p></details>
     <details><summary>ce qu’est une idée d’écriture</summary><p>une idée d’écriture, c’est une phrase courte qui te donne un point de départ quand tu ne sais pas quoi écrire. sur l’accueil, touche le dé dans la ligne d’écriture pour une idée rapide, ou « idée » sur la carte pour les idées classées par thème. tu réponds par écrit, avec une note vocale ou avec une photo de ta journée, et ta banane ne lit jamais ce que tu écris. <a href="../prompts/">voici à quoi elles ressemblent dans l’app.</a></p></details>
     <details><summary>aller plus loin</summary><p>touche « idée » sur la carte, puis « aller plus loin ». il y a huit suites, chacune de six ou sept idées sur un seul sujet, comme l’argent ou une personne à qui tu penses souvent. ouvre-en une et réponds aux idées dans l’ordre, par écrit ou avec une note vocale. la dernière idée est une entrée avec quelques cases, qui en fait un plan. rien n’expire, donc tu peux répondre à une idée maintenant et à la suivante la semaine prochaine.</p></details>
-    <details><summary>le mot ou le jeu du jour</summary><p>après la première entrée que tu enregistres chaque jour, un petit plus apparaît. c’est un mot ou une info, avec un petit jeu si tu en as envie. rien ne compte le nombre de fois où tu joues, et ta banane ne change pas pour autant.</p></details>
-    <details><summary>les mondes</summary><p>ouvre « apparence » dans l’onglet « toi » et choisis un monde sous « accueil » : simple, la planète, les nuages ou les blocs. touche les choses et elles bougent, et écarte deux doigts pour regarder de plus près. la serre n’existe plus, et si ta banane y vivait, elle est maintenant sur l’accueil simple jusqu’à ce que tu choisisses un autre monde.</p></details>
+    <details><summary>le petit plus du jour</summary><p>après la première entrée que tu enregistres chaque jour, un petit plus apparaît : un mot un jour, une info le lendemain, avec un petit jeu si tu en as envie. rien ne compte le nombre de fois où tu joues, et ta banane ne change pas pour autant.</p></details>
+    <details><summary>les mondes</summary><p>ouvre « apparence » dans l’onglet « toi » et choisis un monde sous « la maison de ta banane » : simple, la planète, les nuages ou les blocs. touche les choses et elles bougent, et écarte deux doigts pour regarder de plus près. la serre n’existe plus, et si ta banane y vivait, elle est maintenant sur l’accueil simple jusqu’à ce que tu choisisses un autre monde.</p></details>
     <details><summary>le mode nuit</summary><p>ouvre « mode nuit » dans les réglages de l’onglet « toi » et choisis « désactivé », « activé » ou « suivre le téléphone ». toute l’app passe à un brun chaud, et avec « suivre le téléphone » elle s’assombrit en même temps que ton téléphone. le monde de ta banane s’assombrit la nuit dans tous les cas.</p></details>
     <details><summary>ta semaine</summary><p>le dimanche et le lundi, l’accueil peut montrer une carte appelée « ta semaine ». elle compte les jours où tu as écrit, tes photos et tes notes vocales, et montre ta plus longue page. la banane ne lit jamais ce que tu écris.</p></details>
     <details><summary>ton journal en chiffres</summary><p>ouvre « ton journal en chiffres » sous « ton journal », dans l’onglet « toi ». tu y vois tes entrées, tes jours d’écriture, ta plus longue période et quelques autres chiffres, calculés sur ton téléphone à chaque ouverture. cette page est protégée par le verrouillage si tu l’as activé.</p></details>
@@ -136,6 +146,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"fermer";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>what's new in skriblio</title>
 <meta name="description" content="every release of the skriblio phone app and the desktop companion, newest first, with what changed for you in plain words." />
 <link rel="canonical" href="https://skriblio.com/whats-new/" />
@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../site.css?v=site2618" />
+<link rel="stylesheet" href="../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -40,6 +40,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../"><img class="px" src="../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="language: english"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>english</span><b>en</b></summary>
+      <nav aria-label="languages">
+        <a href="../" lang="en" hreflang="en" aria-current="true">english</a>
+        <a href="../de/" lang="de" hreflang="de">deutsch</a>
+        <a href="../fr/" lang="fr" hreflang="fr">français</a>
+        <a href="../es/" lang="es" hreflang="es">español</a>
+        <a href="../it/" lang="it" hreflang="it">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="site">
       <a href="../">home</a>
@@ -47,7 +58,6 @@
       <a href="../desktop/">desktop companion</a>
       <a href="../whats-new/" aria-current="page">what's new</a>
       <a href="../support/">support</a>
-      <a href="#lang">language</a>
     </nav>
   </div>
 </header>
@@ -60,52 +70,27 @@
   </div>
 </section>
 
-<section class="hm hm-sm" aria-labelledby="r-desk-1-1-2">
+<section class="hm hm-sm" aria-labelledby="r-phone-1-3-1">
   <div class="hm-copy wide">
-    <p class="hm-label">desktop companion</p>
-    <h2 id="r-desk-1-1-2">desktop companion 1.1.2</h2>
+    <p class="hm-label">december 2026</p>
+    <h2 id="r-phone-1-3-1">phone app 1.3.1</h2>
 
     <ul class="hm-list plain">
-      <li><span>every banana walks at an even pace now.</span></li>
-      <li><span>'send feedback' is in the panel's settings, and it goes to the skriblio team from inside the companion.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">on windows</p>
-    <ul class="hm-list plain">
-      <li><span>the panel is still new on windows. if it doesn't take your typing on your computer, the page you know opens instead.</span></li>
+      <li><span>skriblio now speaks german, french, spanish and italian.</span></li>
+      <li><span>there are small improvements and fixes.</span></li>
     </ul>
   </div>
 </section>
 
-<section class="hm hm-sm" aria-labelledby="r-desk-1-1-1">
+<section class="hm hm-sm" aria-labelledby="r-phone-1-3-0">
   <div class="hm-copy wide">
-    <p class="hm-label">desktop companion</p>
-    <h2 id="r-desk-1-1-1">desktop companion 1.1.1</h2>
+    <p class="hm-label">december 2026</p>
+    <h2 id="r-phone-1-3-0">phone app 1.3.0</h2>
 
     <ul class="hm-list plain">
-      <li><span>settings in the panel is a rounded card like the rest of the panel.</span></li>
-      <li><span>when your journal can't be opened in the panel, it says so in plain words.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">on windows</p>
-    <ul class="hm-list plain">
-      <li><span>the panel is still new on windows. if it doesn't take your typing on your computer, the page you know opens instead.</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="hm hm-sm" aria-labelledby="r-desk-1-1-0">
-  <div class="hm-copy wide">
-    <p class="hm-label">desktop companion</p>
-    <h2 id="r-desk-1-1-0">desktop companion 1.1.0</h2>
-
-    <ul class="hm-list plain">
-      <li><span>your banana stays in the panel while you write and jumps back down when you close it.</span></li>
-      <li><span>the panel has its own settings for the paper, the text size, the shortcut and whether the screen's edge opens it.</span></li>
-      <li><span>'friends' in the panel has this week's prompt with a friend, and you can write your answer there.</span></li>
-      <li><span>your banana keeps to the sides of your screen, and now and then it climbs a window and sits on top.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">on windows</p>
-    <ul class="hm-list plain">
-      <li><span>the panel is still new on windows. if it doesn't take your typing on your computer, the page you know opens instead.</span></li>
+      <li><span>you can start an entry straight from home now: type it, say it or add a photo.</span></li>
+      <li><span>there are more than twice as many prompts, and new ways to journal in journal school.</span></li>
+      <li><span>there are small improvements and fixes.</span></li>
     </ul>
   </div>
 </section>
@@ -144,60 +129,6 @@
   </div>
 </section>
 
-<section class="hm hm-sm" aria-labelledby="r-phone-1-2-5">
-  <div class="hm-copy wide">
-    <p class="hm-label">november 2026</p>
-    <h2 id="r-phone-1-2-5">phone app 1.2.5</h2>
-
-    <p class="hm-label hm-sub">new ways to journal</p>
-    <ul class="hm-list plain">
-      <li><span>you can write a letter to yourself: tap 'journal', then 'get a prompt', then 'a letter to yourself'. you choose when it opens, in a month, in six months, in a year, or on a day and time you pick. until then it can't be read, even by you, and it waits under 'letters to yourself' in the 'you' tab. on the day you get one notification, and then it's an ordinary entry.</span></li>
-      <li><span>'add location' shows up after you save an entry. tap it and the entry keeps the name of your town or neighbourhood, with no street in it. it only happens when you choose it.</span></li>
-      <li><span>there's a favourite button beside 'save' on the writing screen. turn it on and the entry hangs on your memory tree as soon as you save it.</span></li>
-      <li><span>'i wrote on paper' asks you first. a day marked on paper is just a mark, and it doesn't add an entry to memories.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">memories and the tree</p>
-    <ul class="hm-list plain">
-      <li><span>the tab that holds your journal has a new name: 'memories'.</span></li>
-      <li><span>memories has one switch with three views: a list, your tree and a gallery. it opens on the tree.</span></li>
-      <li><span>the gallery shows your photos, voice notes and doodles together, each with a small favourite button. tap it to hang it on your tree, or tap it again to take it off.</span></li>
-      <li><span>on the gallery there's a 'map' switch for photos and voice notes. it shows the places you added, and you tap a place to see what you made there.</span></li>
-      <li><span>drag the edge of the list or the gallery to jump to a month.</span></li>
-      <li><span>the memory tree is calmer: the month names are faint, and at most 18 cards hang loose at a time. older months gather into bunches, and cards at the front never lie on each other.</span></li>
-      <li><span>you can zoom out much further, and there's grass, a few stones and small flowers around the tree.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">prompts and journal school</p>
-    <ul class="hm-list plain">
-      <li><span>every journal school format has a 'start one now' button that opens a new entry with that format's steps in it.</span></li>
-      <li><span>hold a prompt in the library and tap 'use next time'. it waits at the top of the journal menu the next time you open it, and you can keep one at a time.</span></li>
-      <li><span>shake your phone for another prompt, on the journal menu and on the writing screen. it does the same as the dice, and the app tells you once.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">after you save</p>
-    <ul class="hm-list plain">
-      <li><span>after every save you're asked how the day was. then today's extra comes up as a small sheet with 'play a game' and 'done'.</span></li>
-      <li><span>there are seven games now: rock paper scissors and four in a row joined the five from before. you can only play after you've journaled that day.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">bring your journal with you</p>
-    <ul class="hm-list plain">
-      <li><span>'import a journal' is in settings, and it reads an export from the day one app, apple journal, the journey app or daylio. before anything is kept it shows how many entries it found and the dates they cover. it also lists anything it left out, like attachments that aren't photos. then you choose 'add them to memories' or 'not now'.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">your banana and home</p>
-    <ul class="hm-list plain">
-      <li><span>all eleven bananas have new drawings, with a little more detail.</span></li>
-      <li><span>they have new moves: sitting on the floor, reading, sitting in an armchair, lying in a hammock, running, and a few dances.</span></li>
-      <li><span>the home screen with no world picked is plainer. beside your banana there's an armchair under a lamp, a hammock, a plant and a window that shows the weather. some days there's nothing but the banana.</span></li>
-      <li><span>at night, from eight in the evening until six in the morning, that home turns navy with a few stars, and the lamp is lit.</span></li>
-    </ul>
-    <p class="hm-label hm-sub">small things</p>
-    <ul class="hm-list plain">
-      <li><span>'send feedback' is in settings. type what you want to say and it goes from inside the app. it sends your words, an optional line about what you were doing, your skriblio version, iphone or android, and your account.</span></li>
-      <li><span>there's a new paper with a dot grid. the kraft paper is gone, and if you had picked it you get cream.</span></li>
-      <li><span>'start your first ten again' in settings clears the ticks and brings the list back on home. it asks first.</span></li>
-      <li><span>on the desktop companion, the tree shows your memory tree and your entries, after your computer checks that it's you.</span></li>
-    </ul>
-  </div>
-</section>
-
 <section class="hm hm-sm" aria-labelledby="r-phone-1-2-13">
   <div class="hm-copy wide">
     <p class="hm-label">november 2026</p>
@@ -206,6 +137,21 @@
     <ul class="hm-list plain">
       <li><span>your banana now stays out where you can see him in every world.</span></li>
       <li><span>the things around him keep to their own spots.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hm hm-sm" aria-labelledby="r-phone-1-2-12">
+  <div class="hm-copy wide">
+    <p class="hm-label">november 2026</p>
+    <h2 id="r-phone-1-2-12">phone app 1.2.12</h2>
+
+    <ul class="hm-list plain">
+      <li><span>you can keep a journal with a friend: you both answer the same prompt each week, and your page opens theirs. you can block or report a friend from their page.</span></li>
+      <li><span>your banana has a new world to live in, the blocks, which is stone towers in still water. you pick the planet, the clouds, the blocks or a plain home in 'appearance', and the greenhouse is gone.</span></li>
+      <li><span>night mode turns the app dark, and it can follow your phone.</span></li>
+      <li><span>on a sunday, home can show a card with your week.</span></li>
+      <li><span>the memory tree is calmer, with less hanging on it at once, and the writing page is simpler.</span></li>
     </ul>
   </div>
 </section>
@@ -303,17 +249,56 @@
   </div>
 </section>
 
-<section class="hm hm-sm" aria-labelledby="r-phone-1-2-12">
+<section class="hm hm-sm" aria-labelledby="r-phone-1-2-5">
   <div class="hm-copy wide">
     <p class="hm-label">november 2026</p>
-    <h2 id="r-phone-1-2-12">phone app 1.2.12</h2>
+    <h2 id="r-phone-1-2-5">phone app 1.2.5</h2>
 
+    <p class="hm-label hm-sub">new ways to journal</p>
     <ul class="hm-list plain">
-      <li><span>you can keep a journal with a friend: you both answer the same prompt each week, and your page opens theirs. you can block or report a friend from their page.</span></li>
-      <li><span>your banana has a new world to live in, the blocks, which is stone towers in still water. you pick the planet, the clouds, the blocks or a plain home in 'appearance', and the greenhouse is gone.</span></li>
-      <li><span>night mode turns the app dark, and it can follow your phone.</span></li>
-      <li><span>on a sunday, home can show a card with your week.</span></li>
-      <li><span>the memory tree is calmer, with less hanging on it at once, and the writing page is simpler.</span></li>
+      <li><span>you can write a letter to yourself: tap 'journal', then 'get a prompt', then 'a letter to yourself'. you choose when it opens, in a month, in six months, in a year, or on a day and time you pick. until then it can't be read, even by you, and it waits under 'letters to yourself' in the 'you' tab. on the day you get one notification, and then it's an ordinary entry.</span></li>
+      <li><span>'add location' shows up after you save an entry. tap it and the entry keeps the name of your town or neighbourhood, with no street in it. it only happens when you choose it.</span></li>
+      <li><span>there's a favourite button beside 'save' on the writing screen. turn it on and the entry hangs on your memory tree as soon as you save it.</span></li>
+      <li><span>'i wrote on paper' asks you first. a day marked on paper is just a mark, and it doesn't add an entry to memories.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">memories and the tree</p>
+    <ul class="hm-list plain">
+      <li><span>the tab that holds your journal has a new name: 'memories'.</span></li>
+      <li><span>memories has one switch with three views: a list, your tree and a gallery. it opens on the tree.</span></li>
+      <li><span>the gallery shows your photos, voice notes and doodles together, each with a small favourite button. tap it to hang it on your tree, or tap it again to take it off.</span></li>
+      <li><span>on the gallery there's a 'map' switch for photos and voice notes. it shows the places you added, and you tap a place to see what you made there.</span></li>
+      <li><span>drag the edge of the list or the gallery to jump to a month.</span></li>
+      <li><span>the memory tree is calmer: the month names are faint, and at most 18 cards hang loose at a time. older months gather into bunches, and cards at the front never lie on each other.</span></li>
+      <li><span>you can zoom out much further, and there's grass, a few stones and small flowers around the tree.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">prompts and journal school</p>
+    <ul class="hm-list plain">
+      <li><span>every journal school format has a 'start one now' button that opens a new entry with that format's steps in it.</span></li>
+      <li><span>hold a prompt in the library and tap 'use next time'. it waits at the top of the journal menu the next time you open it, and you can keep one at a time.</span></li>
+      <li><span>shake your phone for another prompt, on the journal menu and on the writing screen. it does the same as the dice, and the app tells you once.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">after you save</p>
+    <ul class="hm-list plain">
+      <li><span>after every save you're asked how the day was. then today's extra comes up as a small sheet with 'play a game' and 'done'.</span></li>
+      <li><span>there are seven games now: rock paper scissors and four in a row joined the five from before. you can only play after you've journaled that day.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">bring your journal with you</p>
+    <ul class="hm-list plain">
+      <li><span>'import a journal' is in settings, and it reads an export from the day one app, apple journal, the journey app or daylio. before anything is kept it shows how many entries it found and the dates they cover. it also lists anything it left out, like attachments that aren't photos. then you choose 'add them to memories' or 'not now'.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">your banana and home</p>
+    <ul class="hm-list plain">
+      <li><span>all eleven bananas have new drawings, with a little more detail.</span></li>
+      <li><span>they have new moves: sitting on the floor, reading, sitting in an armchair, lying in a hammock, running, and a few dances.</span></li>
+      <li><span>the home screen with no world picked is plainer. beside your banana there's an armchair under a lamp, a hammock, a plant and a window that shows the weather. some days there's nothing but the banana.</span></li>
+      <li><span>at night, from eight in the evening until six in the morning, that home turns navy with a few stars, and the lamp is lit.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">small things</p>
+    <ul class="hm-list plain">
+      <li><span>'send feedback' is in settings. type what you want to say and it goes from inside the app. it sends your words, an optional line about what you were doing, your skriblio version, iphone or android, and your account.</span></li>
+      <li><span>there's a new paper with a dot grid. the kraft paper is gone, and if you had picked it you get cream.</span></li>
+      <li><span>'start your first ten again' in settings clears the ticks and brings the list back on home. it asks first.</span></li>
+      <li><span>on the desktop companion, the tree shows your memory tree and your entries, after your computer checks that it's you.</span></li>
     </ul>
   </div>
 </section>
@@ -329,6 +314,56 @@
       <li><span>your banana has new drawn moves on home, in the worlds and on the widgets.</span></li>
       <li><span>on a day you journaled in your notebook, you can tap 'i wrote on paper' to mark it.</span></li>
       <li><span>a new sheet shows how to put your banana on your mac or windows computer.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hm hm-sm" aria-labelledby="r-desk-1-1-2">
+  <div class="hm-copy wide">
+    <p class="hm-label">26 november 2026</p>
+    <h2 id="r-desk-1-1-2">desktop companion 1.1.2</h2>
+
+    <ul class="hm-list plain">
+      <li><span>every banana walks at an even pace now.</span></li>
+      <li><span>'send feedback' is in the panel's settings, and it goes to the skriblio team from inside the companion.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">on windows</p>
+    <ul class="hm-list plain">
+      <li><span>the panel is still new on windows. if it doesn't take your typing on your computer, the page you know opens instead.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hm hm-sm" aria-labelledby="r-desk-1-1-1">
+  <div class="hm-copy wide">
+    <p class="hm-label">19 november 2026</p>
+    <h2 id="r-desk-1-1-1">desktop companion 1.1.1</h2>
+
+    <ul class="hm-list plain">
+      <li><span>settings in the panel is a rounded card like the rest of the panel.</span></li>
+      <li><span>when your journal can't be opened in the panel, it says so in plain words.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">on windows</p>
+    <ul class="hm-list plain">
+      <li><span>the panel is still new on windows. if it doesn't take your typing on your computer, the page you know opens instead.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hm hm-sm" aria-labelledby="r-desk-1-1-0">
+  <div class="hm-copy wide">
+    <p class="hm-label">18 november 2026</p>
+    <h2 id="r-desk-1-1-0">desktop companion 1.1.0</h2>
+
+    <ul class="hm-list plain">
+      <li><span>your banana stays in the panel while you write and jumps back down when you close it.</span></li>
+      <li><span>the panel has its own settings for the paper, the text size, the shortcut and whether the screen's edge opens it.</span></li>
+      <li><span>'friends' in the panel has this week's prompt with a friend, and you can write your answer there.</span></li>
+      <li><span>your banana keeps to the sides of your screen, and now and then it climbs a window and sits on top.</span></li>
+    </ul>
+    <p class="hm-label hm-sub">on windows</p>
+    <ul class="hm-list plain">
+      <li><span>the panel is still new on windows. if it doesn't take your typing on your computer, the page you know opens instead.</span></li>
     </ul>
   </div>
 </section>
@@ -473,6 +508,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"close";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

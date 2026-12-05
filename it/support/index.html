@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>aiuto skriblio</title>
-<meta name="description" content="come annullare l'abbonamento, chiedere un rimborso, esportare il tuo diario, usare il tuo albero dei ricordi o eliminare il tuo account, e come scrivere a una persona vera." />
+<meta name="description" content="come annullare l'abbonamento, chiedere un rimborso, esportare il diario, usare l'albero dei ricordi o eliminare l'account, e come scrivere a una persona vera." />
 <link rel="canonical" href="https://skriblio.com/it/support/" />
 <link rel="alternate" hreflang="en" href="https://skriblio.com/support/" />
 <link rel="alternate" hreflang="de" href="https://skriblio.com/de/support/" />
@@ -25,7 +25,7 @@
 <meta property="og:locale:alternate" content="es_ES" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="aiuto skriblio" />
-<meta property="og:description" content="come annullare l'abbonamento, chiedere un rimborso, esportare il tuo diario, usare il tuo albero dei ricordi o eliminare il tuo account, e come scrivere a una persona vera." />
+<meta property="og:description" content="come annullare l'abbonamento, chiedere un rimborso, esportare il diario, usare l'albero dei ricordi o eliminare l'account, e come scrivere a una persona vera." />
 <meta property="og:url" content="https://skriblio.com/it/support/" />
 <meta property="og:image" content="https://skriblio.com/assets/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -33,7 +33,7 @@
 <meta property="og:image:alt" content="un diario con dentro una banana. ned è una banana tutta tonda su uno sfondo color crema." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="aiuto skriblio" />
-<meta name="twitter:description" content="come annullare l'abbonamento, chiedere un rimborso, esportare il tuo diario, usare il tuo albero dei ricordi o eliminare il tuo account, e come scrivere a una persona vera." />
+<meta name="twitter:description" content="come annullare l'abbonamento, chiedere un rimborso, esportare il diario, usare l'albero dei ricordi o eliminare l'account, e come scrivere a una persona vera." />
 <meta name="twitter:image" content="https://skriblio.com/assets/og.png" />
 <meta name="twitter:image:alt" content="un diario con dentro una banana. ned è una banana tutta tonda su uno sfondo color crema." />
 <meta name="theme-color" content="#F6EBD2" />
@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../../site.css?v=site2618" />
+<link rel="stylesheet" href="../../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -50,6 +50,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../../"><img class="px" src="../../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="lingua: italiano"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>italiano</span><b>it</b></summary>
+      <nav aria-label="lingue">
+        <a href="../../support/" lang="en" hreflang="en">english</a>
+        <a href="../../de/support/" lang="de" hreflang="de">deutsch</a>
+        <a href="../../fr/support/" lang="fr" hreflang="fr">français</a>
+        <a href="../../es/support/" lang="es" hreflang="es">español</a>
+        <a href="../../it/support/" lang="it" hreflang="it" aria-current="true">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="sito">
       <a href="../../it/">home</a>
@@ -57,7 +68,6 @@
       <a href="../../it/desktop/">compagno da scrivania</a>
       <a href="../../whats-new/">novità</a>
       <a href="../../it/support/" aria-current="page">aiuto</a>
-      <a href="#lang">lingua</a>
     </nav>
   </div>
 </header>
@@ -71,9 +81,9 @@
 </section>
 <section class="hm hm-sm hm-end" aria-label="domande e risposte">
   <div class="faq hm-faq">
-    <details><summary>come annullo l'abbonamento</summary><p>l'abbonamento passa da apple o da google, quindi si annulla da loro. su un iphone apri impostazioni, tocca il tuo nome, poi «abbonamenti» e skriblio. su android apri il play store, tocca il tuo profilo, poi «pagamenti e abbonamenti». puoi anche aprire «abbonamento» nella scheda «tu» e toccare «gestisci abbonamento». dopo l'annullamento l'abbonamento resta attivo fino alla fine del periodo già pagato. se annulli almeno un giorno prima della fine delle due settimane gratis, non paghi niente.</p></details>
+    <details><summary>come annullo l'abbonamento</summary><p>l'abbonamento passa da apple o da google, quindi si annulla da loro. su un iphone apri le impostazioni, tocca il tuo nome, poi «abbonamenti» e skriblio. su android apri il play store, tocca il tuo profilo, poi «pagamenti e abbonamenti». puoi anche aprire «abbonamento» nella scheda «tu» e toccare «gestisci abbonamento». dopo l'annullamento l'abbonamento resta attivo fino alla fine del periodo già pagato. se annulli almeno un giorno prima della fine delle due settimane gratis, non ti viene addebitato niente.</p></details>
     <details><summary>come chiedo un rimborso</summary><p>anche i rimborsi passano da apple o da google. su un iphone vai su reportaproblem.apple.com e accedi con lo stesso account apple. su android apri il play store, tocca il tuo profilo, poi «pagamenti e abbonamenti», scegli l'ordine e chiedi il rimborso. noi non vediamo la tua carta e non possiamo muovere denaro, quindi non possiamo farlo al posto tuo.</p></details>
-    <details><summary>il prezzo, e come funzionano le settimane gratis</summary><p>scegli un piano nell'app, e le prime due settimane sono gratis: non ti viene addebitato niente prima che finiscano. dopo c'è un piano annuale e un piano mensile, e il prezzo che vedi prima di pagare dipende dal tuo paese. l'abbonamento si rinnova automaticamente finché non lo annulli. se annulli almeno un giorno prima della fine delle due settimane, non paghi niente.</p></details>
+    <details><summary>il prezzo, e come funzionano le settimane gratis</summary><p>scegli un piano nell'app, e le prime due settimane sono gratis: non ti viene addebitato niente prima che finiscano. dopo c'è un piano annuale e un piano mensile, e il prezzo che vedi prima di pagare dipende dal tuo paese. l'abbonamento si rinnova automaticamente finché non lo annulli. se annulli almeno un giorno prima della fine delle due settimane, non ti viene addebitato niente.</p></details>
     <details><summary>cosa succede al mio diario se l'abbonamento finisce</summary><p>le tue voci restano dove sono, e anche senza abbonamento puoi sempre esportare tutto o eliminare tutto. per scrivere di nuovo, scegli un piano nell'app.</p></details>
     <details><summary>come recupero il mio diario</summary><p>apri «esporta i dati» nelle «impostazioni», nella scheda «tu». puoi scaricare un file di testo, un pdf impaginato per la stampa o uno zip con tutto, foto e note vocali comprese. l'esportazione funziona con o senza abbonamento, anche dopo le due settimane gratis.</p></details>
     <details><summary>come elimino il mio account</summary><p>tocca «elimina account» nelle «impostazioni», nella scheda «tu», e conferma. l'eliminazione è immediata, e le tue voci, le tue foto, le tue note vocali e la tua banana vengono eliminate, quindi prima esporta se vuoi una copia. se non hai più l'app, la pagina <a href="../delete-account/">elimina il tuo account</a> spiega come chiedercelo via email.</p></details>
@@ -89,7 +99,7 @@
     <details><summary>tenere un diario con un amico</summary><p>apri la scheda «amici», tocca «invita un amico» e manda il link. si apre un diario condiviso, con uno spunto a settimana. ognuno scrive la sua risposta, e leggi quella dell'altro dopo aver scritto la tua. un amico che non conosce ancora skriblio crea un account e sceglie un piano, poi tocca di nuovo il link. puoi tenere un diario condiviso con tre amici al massimo. un amico vede la tua banana, il tuo nome, se oggi hai scritto e le pagine scritte insieme. nient'altro del tuo diario viene condiviso. tocca la banana di un amico per aprire la sua pagina, dove puoi chiudere il diario condiviso, bloccare quell'amico o segnalarlo.</p></details>
     <details><summary>cos'è uno spunto</summary><p>uno spunto è una frase breve che ti dà un punto di partenza quando non sai cosa scrivere. nella scheda «home», tocca il dado nella riga di scrittura per uno spunto veloce, o «spunto» nel riquadro per gli spunti divisi per tema. rispondi scrivendo, con una nota vocale o con una foto della tua giornata, e la tua banana non legge mai quello che scrivi. <a href="../prompts/">ecco come appaiono nell'app.</a></p></details>
     <details><summary>vai più a fondo</summary><p>tocca «spunto» nel riquadro, poi «vai più a fondo». ci sono otto percorsi, ognuno di sei o sette spunti su un solo argomento, come i soldi o una persona a cui pensi spesso. aprine uno e rispondi agli spunti in ordine, scrivendo o con una nota vocale. l'ultimo spunto è una voce con qualche casella, che lo trasforma in un piano. niente scade, quindi puoi rispondere a uno spunto adesso e al successivo la settimana prossima.</p></details>
-    <details><summary>la parola o il gioco del giorno</summary><p>dopo la prima voce che salvi ogni giorno compare un piccolo extra. è una parola o una curiosità, con un piccolo gioco se ti va. niente conta quante volte giochi, e la tua banana non cambia per questo.</p></details>
+    <details><summary>l'extra di oggi</summary><p>dopo la prima voce che salvi ogni giorno compare un piccolo extra, una parola un giorno e un fatto il giorno dopo, con un piccolo gioco se ti va. niente conta quante volte giochi, e la tua banana non cambia per questo.</p></details>
     <details><summary>i mondi</summary><p>apri «aspetto» nella scheda «tu» e scegli un mondo sotto «la casa della tua banana»: semplice, il pianeta, le nuvole o i blocchi. tocca le cose e si muovono, e allarga due dita per guardare più da vicino. la serra non c'è più, e se la tua banana viveva lì, ora sta sulla home semplice finché non scegli un altro mondo.</p></details>
     <details><summary>la modalità notte</summary><p>apri «modalità notte» nelle impostazioni della scheda «tu» e scegli «disattiva», «attiva» o «come il telefono». tutta l'app passa a un marrone caldo, e con «come il telefono» si scurisce insieme al telefono. il mondo della tua banana si scurisce di notte in ogni caso.</p></details>
     <details><summary>la tua settimana</summary><p>la domenica e il lunedì, la scheda «home» può mostrare un riquadro chiamato «la tua settimana». conta i giorni in cui hai scritto, le tue foto e le tue note vocali, e mostra la tua pagina più lunga. la banana non legge mai quello che scrivi.</p></details>
@@ -100,14 +110,14 @@
     <details><summary>perché il computer chiede la password</summary><p>l'albero mostra le tue voci, quindi prima il computer controlla che sia proprio tu, con touch id, windows hello o la password del computer. la richiede di nuovo dopo un po', e ogni volta che il computer è andato in stop o è stato bloccato.</p></details>
     <details><summary>le tue voci non compaiono ancora sul computer</summary><p>l'albero sul computer ha bisogno di skriblio 1.2.5 o di una versione successiva sul telefono. aggiorna skriblio sul telefono e aprilo una volta, e poi il tuo diario compare anche sul computer.</p></details>
     <details><summary>manca una voce sul computer</summary><p>una voce che hai nascosto nei ricordi o sfocato sul telefono non compare mai su un computer, e nemmeno una voce eliminata. rimettila nei ricordi o mostra di nuovo il suo testo sul telefono, e ricompare sul computer.</p></details>
-    <details><summary>il tuo diario viene conservato sul computer</summary><p>le tue voci restano nel tuo account, e ognuna viene caricata quando la apri, senza essere salvata sul computer. una bozza che non hai ancora salvato è l'unica cosa che resta sul computer.</p></details>
+    <details><summary>se il tuo diario viene conservato sul computer</summary><p>le tue voci restano nel tuo account, e ognuna viene caricata quando la apri, senza essere salvata sul computer. una bozza che non hai ancora salvato è l'unica cosa che resta sul computer.</p></details>
     <details><summary>il pannello e la condivisione dello schermo</summary><p>il pannello viene escluso dalle condivisioni dello schermo, dalle registrazioni e dagli screenshot dove il tuo sistema lo permette, perché può contenere una bozza. alcuni programmi di condivisione e alcuni sistemi più vecchi non sanno escludere una finestra, quindi chiudi il pannello prima di condividere lo schermo se per te è importante.</p></details>
     <details><summary>impedire al pannello di aprirsi dal bordo</summary><p>in questa versione non c'è un'impostazione per farlo. il pannello si apre solo se il puntatore resta un attimo proprio sul bordo dello schermo, e non prende la tastiera finché non fai clic al suo interno. un clic sulla tua banana e la scorciatoia da tastiera sono gli altri due modi per aprirlo.</p></details>
     <details><summary>un video sul compagno da scrivania</summary><p>la pagina <a href="../desktop/">compagno da scrivania</a> ha un video di un minuto in cima, con una voce in inglese. non parte da solo, quindi avvialo quando vuoi. i sottotitoli, in inglese, restano spenti finché non li attivi.</p></details>
     <details><summary>cosa è cambiato nell'ultimo aggiornamento</summary><p>ogni versione dell'app per il telefono e del compagno da scrivania è elencata, dalla più recente alla più vecchia, nella pagina <a href="../../whats-new/">novità</a>, in inglese.</p></details>
     <details><summary>chi può usare skriblio</summary><p>skriblio è per chiunque abbia 16 anni o più, e a 16 o 17 anni hai lo stesso diario privato di tutti gli altri. non ci sono pubblicità né profilazione, e le tue voci restano private a meno che tu non scelga di condividerne una. skriblio non è pensato per chi ha meno di 16 anni.</p></details>
   </div>
-  <p class="hm-lead hm-center">l'<a href="../../privacy/">informativa sulla privacy</a> e i <a href="../../terms/">termini</a> coprono il resto, e sono solo in inglese.</p>
+  <p class="hm-lead hm-center">l'<a href="../../privacy/">informativa privacy</a> e i <a href="../../terms/">termini</a> coprono il resto, e sono solo in inglese.</p>
 </section>
 
 </main>
@@ -120,7 +130,7 @@
       <a href="../../privacy/">privacy</a>
       <a href="../../terms/">termini</a>
     </nav>
-    <p>l'informativa sulla privacy, i termini e le novità sono solo in inglese.</p>
+    <p>l'informativa privacy, i termini e le novità sono solo in inglese.</p>
     <nav aria-label="lingue" id="lang">
       <a href="../../support/" lang="en" hreflang="en">english</a>
       <a href="../../de/support/" lang="de" hreflang="de">deutsch</a>
@@ -136,6 +146,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"chiudi";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

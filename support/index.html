@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add("js")</script>
-<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
+<script>(function(){var k="skriblio-lang";try{document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("#lang a[hreflang],.langpick a[hreflang]");if(a)localStorage.setItem(k,a.getAttribute("hreflang").slice(0,2))});}catch(_){}})()</script>
 <title>skriblio support</title>
 <meta name="description" content="how to cancel, get a refund, export your journal, use your memory tree or delete your account, and how to reach a person." />
 <link rel="canonical" href="https://skriblio.com/support/" />
@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <link rel="preload" href="../assets/DepartureMono-Regular.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="../site.css?v=site2618" />
+<link rel="stylesheet" href="../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
 </head>
@@ -50,6 +50,17 @@
 <header class="top">
   <div class="in">
     <a class="wordmark" href="../"><img class="px" src="../img/faces/ned-board.png" alt="" width="32" height="32" />skriblio</a>
+
+    <details class="langpick">
+      <summary aria-label="language: english"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg><span>english</span><b>en</b></summary>
+      <nav aria-label="languages">
+        <a href="../support/" lang="en" hreflang="en" aria-current="true">english</a>
+        <a href="../de/support/" lang="de" hreflang="de">deutsch</a>
+        <a href="../fr/support/" lang="fr" hreflang="fr">français</a>
+        <a href="../es/support/" lang="es" hreflang="es">español</a>
+        <a href="../it/support/" lang="it" hreflang="it">italiano</a>
+      </nav>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
     <nav class="main" id="nav" aria-label="site">
       <a href="../">home</a>
@@ -57,7 +68,6 @@
       <a href="../desktop/">desktop companion</a>
       <a href="../whats-new/">what's new</a>
       <a href="../support/" aria-current="page">support</a>
-      <a href="#lang">language</a>
     </nav>
   </div>
 </header>
@@ -89,8 +99,8 @@
     <details><summary>journaling with a friend</summary><p>open the friends tab, tap 'invite a friend' and send the link. it opens a journal for the two of you, with one prompt a week. you each write an answer, and you read theirs once yours is in. a friend new to skriblio signs up and picks a plan first, then taps the link again. you can keep a journal with up to three friends. a friend sees your banana, your first name, if you journaled today and the pages you write together. nothing else in your journal is shared. tap a friend's banana to open their page, where you can end the journal, block them or report them.</p></details>
     <details><summary>what a prompt is</summary><p>a prompt is one short thing to answer when you don't know where to start. tap the dice in the writing line on home for a quick one, or 'prompt' on the card for the library of topics. you answer by typing, with a voice note or with a photo of your day, and your banana never reads what you write. <a href="../prompts/">here's how they look inside.</a></p></details>
     <details><summary>go deeper</summary><p>tap 'prompt' on the card, then 'go deeper'. it has eight series, each six or seven prompts on one subject, like money or a person you keep thinking about. open one and answer the prompts in order, by typing or with a voice note. the last prompt is an entry with a few boxes that turns it into a plan. nothing expires, so you can do one now and the next one next week.</p></details>
-    <details><summary>today's word or game</summary><p>after the first entry you save each day, a small extra shows up. it's a word or a fact, with a tiny game if you want one. nothing counts how often you play, and your banana doesn't change because of it.</p></details>
-    <details><summary>worlds</summary><p>open 'appearance' in the 'you' tab and pick one under 'home screen': plain, the planet, the clouds or the blocks. tap things and they move, and pinch with two fingers to look closer. the greenhouse is gone, and if your banana lived there it's on the plain home now until you pick another.</p></details>
+    <details><summary>today's extra</summary><p>after the first entry you save each day, a small extra shows up. it's a word one day and a fact the next, with a tiny game if you want one. nothing counts how often you play, and your banana doesn't change because of it.</p></details>
+    <details><summary>worlds</summary><p>open 'appearance' in the 'you' tab and pick one under 'your banana's home': plain, the planet, the clouds or the blocks. tap things and they move, and pinch with two fingers to look closer. the greenhouse is gone, and if your banana lived there it's on the plain home now until you pick another.</p></details>
     <details><summary>night mode</summary><p>open 'night mode' in settings in the 'you' tab and pick 'off', 'on' or 'follow the phone'. the whole app turns a warm brown, and with 'follow the phone' it goes dark when your phone does. your banana's world gets dark at night either way.</p></details>
     <details><summary>your week</summary><p>on a sunday and a monday, home can show a card called 'your week'. it counts the days you wrote, your photos and your voice notes, and shows your longest page. the banana never reads what you write.</p></details>
     <details><summary>your journal in numbers</summary><p>open 'your journal in numbers' under 'your journal' in the 'you' tab. it shows your journal entries, your days journaled, your longest stretch and a few more things, counted on your phone each time you open it. it sits behind the lock if you have one on.</p></details>
@@ -135,6 +145,9 @@
 b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));n.classList.toggle("open",!o);b.textContent=o?"menu":"close";});
 n.addEventListener("click",function(e){if(e.target.tagName==="A"){b.setAttribute("aria-expanded","false");n.classList.remove("open");b.textContent="menu";}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus();}});})();
+(function(){var d=document.querySelector(".langpick");if(!d)return;
+document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});})();
 </script>
 </body>
 </html>

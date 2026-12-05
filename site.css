@@ -54,6 +54,22 @@ nav.main { display: flex; gap: 24px; font-family: var(--mono); font-size: 13px; 
 nav.main a { padding: 8px 2px; border-radius: 6px; }
 nav.main a:hover, nav.main a[aria-current] { color: var(--ink); }
 nav.main a[aria-current] { box-shadow: inset 0 -2px 0 var(--banana); }
+/* the language picker (5 Dec 2026): a pill in the header with this page's language, opening the five */
+header.top nav.main { order: 1; margin-left: auto; }
+.langpick { order: 2; position: relative; font-family: var(--mono); font-size: 13px; }
+.menu { order: 3; }
+.langpick summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; color: var(--ink); background: var(--glass); border: 1px solid var(--glass-border); border-radius: 999px; padding: 8px 14px; }
+.langpick summary::-webkit-details-marker { display: none; }
+.langpick summary b { display: none; font-weight: 400; }
+.langpick summary::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); margin-left: 2px; transition: transform 0.15s; }
+.langpick[open] summary::after { transform: translateY(1px) rotate(225deg); }
+.langpick summary:hover { background: rgba(255, 250, 238, 0.85); }
+.langpick nav { position: absolute; right: 0; top: calc(100% + 8px); min-width: 168px; display: flex; flex-direction: column; padding: 6px; background: rgba(251, 243, 225, 0.98); border: 1px solid var(--glass-border); border-radius: 16px; box-shadow: 0 16px 30px rgba(110, 74, 31, 0.14); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+.langpick nav a { padding: 10px 12px; border-radius: 10px; color: var(--soft); display: flex; justify-content: space-between; align-items: center; }
+.langpick nav a:hover { background: rgba(242, 194, 48, 0.16); color: var(--ink); }
+.langpick nav a[aria-current] { color: var(--ink); }
+.langpick nav a[aria-current]::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--banana); }
+@media (max-width: 960px) { .js .langpick { margin-left: auto; } .langpick summary span { display: none; } .langpick summary b { display: inline; } .langpick summary { padding: 8px 12px; } .langpick summary::after { display: none; } }
 .menu { display: none; font: inherit; font-family: var(--mono); font-size: 13px; color: var(--ink); background: var(--glass); border: 1px solid var(--glass-border); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
 @media (max-width: 960px) {
   .js .menu { display: inline-flex; }
