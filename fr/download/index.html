@@ -44,6 +44,7 @@
 <link rel="stylesheet" href="../../site.css?v=site2620" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6EQ5FSL2TK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6EQ5FSL2TK',{allow_google_signals:false,allow_ad_personalization_signals:false,anonymize_ip:true});</script>
+<script>(function(){var q=new URLSearchParams(location.search),src=(q.get("utm_source")||"").toLowerCase();if(src!=="pinterest"||location.pathname.indexOf("/download")===0)return;var ua=navigator.userAgent||"";if(!/iPhone|iPad|iPod|Android/.test(ua)&&!(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1))return;location.replace("/download/?ref=pinterest");})();</script>
 </head>
 <body class="home">
 <a class="skip" href="#main">aller au contenu</a>
@@ -110,6 +111,15 @@
 (function () {
   var ios = "https://apps.apple.com/app/id6807967868", play = "https://play.google.com/store/apps/details?id=com.steadylabs.skriblio.app";
   if (!ios && !play) return;
+  // ?ref=pinterest (or tiktok-bio, a creator's name...) tags the store link so each channel's installs show up:
+  // App Store Connect > Analytics > Campaigns (pt is our provider token) and Play Console's UTM acquisition report.
+  var ref = (new URLSearchParams(location.search).get("ref") || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40);
+  if (ref) {
+    ios += "?pt=128683430&ct=" + ref + "&mt=8";
+    play += "&referrer=" + encodeURIComponent("utm_source=" + ref + "&utm_medium=social&utm_campaign=" + ref);
+  }
+  if (document.getElementById("ios")) document.getElementById("ios").href = ios;
+  if (document.getElementById("android")) document.getElementById("android").href = play;
   var ua = navigator.userAgent || "";
   var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var isAndroid = /Android/.test(ua);
@@ -120,7 +130,7 @@
   function go(url, store) {
     var gone = false;
     function leave() { if (!gone) { gone = true; location.replace(url); } }
-    try { gtag("event", "store_redirect", { store: store, transport_type: "beacon", event_callback: leave }); } catch (e) {}
+    try { gtag("event", "store_redirect", { store: store, ref: ref || "none", transport_type: "beacon", event_callback: leave }); } catch (e) {}
     setTimeout(leave, 800);
   }
   if (isIOS && ios) { fine.textContent = "tu es sur un iphone, donc il suffit de toucher le bouton."; g.hidden = true; if (qrs) qrs.hidden = true; go(ios, "app_store"); return; }
