@@ -13,108 +13,45 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet" />
 <style>
-  :root { --cream:#F6F1E7; --cream2:#EFE8DA; --ink:#141414; --soft:#6E6A63; --yellow:#F2C230; --bad:#B9483B; --good:#4E7A4A; }
+  :root { --cream:#F6F1E7; --ink:#141414; --soft:#6E6A63; --yellow:#F2C230; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--cream); color:var(--ink); font-family: ui-monospace, "SF Mono", Menlo, monospace; -webkit-font-smoothing:antialiased; }
   main { max-width:420px; margin:0 auto; padding:64px 24px 48px; }
   h1 { font-family:"Instrument Serif", Georgia, serif; font-weight:400; font-size:36px; line-height:1.05; margin:20px 0 12px; }
   p { font-size:14px; line-height:1.65; margin:0 0 12px; }
   .soft { color:var(--soft); }
-  .card { background:rgba(255,255,255,.55); border:1px solid rgba(20,20,20,.08); border-radius:18px; padding:18px; margin:24px 0; }
-  label { display:block; font-size:12px; color:var(--soft); margin-bottom:6px; }
-  input { width:100%; font:inherit; font-size:16px; padding:14px; border-radius:12px; border:1px solid rgba(20,20,20,.12); background:var(--cream2); color:var(--ink); outline:none; }
-  input:focus { border-color:var(--yellow); }
-  button { width:100%; margin-top:14px; font:inherit; font-size:15px; padding:16px; border:0; border-radius:14px; background:var(--ink); color:var(--cream); cursor:pointer; }
-  button:disabled { opacity:.4; cursor:default; }
-  .err { color:var(--bad); }
   .peel { width:56px; height:56px; image-rendering:pixelated; display:block; }
-  [hidden] { display:none !important; }
 </style>
 </head>
 <body>
 <main>
   <svg class="peel" viewBox="0 0 8 8" aria-hidden="true"><rect x="3" y="0" width="1" height="1" fill="#141414"/><rect x="2" y="1" width="1" height="2" fill="#F2C230"/><rect x="3" y="1" width="2" height="1" fill="#F2C230"/><rect x="1" y="3" width="1" height="2" fill="#F2C230"/><rect x="2" y="3" width="2" height="1" fill="#D9A400"/><rect x="1" y="5" width="2" height="1" fill="#F2C230"/><rect x="2" y="6" width="3" height="1" fill="#F2C230"/><rect x="4" y="5" width="2" height="1" fill="#F2C230"/><rect x="5" y="4" width="1" height="1" fill="#F2C230"/><rect x="3" y="7" width="1" height="1" fill="#141414"/></svg>
 
-  <section id="loading"><p class="soft">one moment.</p></section>
-
-  <section id="invalid" hidden>
-    <h1>that link isn't one of mine.</h1>
-    <p class="soft">ask your friend to send it again from the app.</p>
-  </section>
-
-  <section id="ask" hidden>
-    <h1 id="hello"></h1>
-    <p id="intro"></p>
-    <p id="wording"></p>
-    <form class="card" id="f">
-      <label for="phone">your whatsapp number, with country code</label>
-      <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="+27 82 000 0000" autocomplete="tel" required />
-      <button type="submit" id="go">ok, tell me if they stop</button>
-      <p class="err" id="err" hidden></p>
-    </form>
-    <p class="soft">nothing is stored until you tap the button. then only your number, the time, and the exact words above.</p>
-  </section>
-
-  <!-- the circle is paused (lane 09, A8): the function no longer says who sent an invite, and takes no number until
-       the whatsapp number is live -->
-  <section id="paused" hidden>
-    <h1>this invite is paused.</h1>
-    <p class="soft">your friend can tell you when it's back.</p>
-  </section>
-
-  <section id="done" hidden>
-    <h1 id="done-title"></h1>
-    <p id="done-body"></p>
-    <p class="soft">you can close this.</p>
-  </section>
+  <!-- Taken down 25 Dec 2026: the whatsapp message this page asked a number for doesn't run, so nothing is asked, read
+       or sent. The page that took the number, for the day it's switched on: git show 5ea84e638:web/accept/index.html
+       (docs/features/accept.md) -->
+  <h1 id="title">this isn't available right now.</h1>
+  <p class="soft" id="line">you don't need to do anything, and you can close this page.</p>
 </main>
 
 <script>
-  // The API lives on Supabase. skriblio.com only hosts this page. Swap FN for prod.
-  const FN = document.currentScript.dataset.fn || "https://qrpoauexqrfcgiyimyxd.supabase.co/functions/v1/accept-invite";
-  const token = new URLSearchParams(location.search).get("token") || location.pathname.split("/").filter(Boolean).pop() || "";
-  const $ = (id) => document.getElementById(id);
-  const show = (id) => { for (const s of ["loading", "invalid", "paused", "ask", "done"]) $(s).hidden = s !== id; };
-
-  async function load() {
-    if (!token) return show("invalid");
-    const r = await fetch(`${FN}?token=${encodeURIComponent(token)}`, { headers: { accept: "application/json" } }).catch(() => null);
-    if (!r || !r.ok) return show("invalid");
-    const v = await r.json();
-    // no inviter in the answer: the circle is paused, and the number field stays hidden
-    if (!v.inviter) return show("paused");
-    if (v.status === "accepted") return finished(v.friendName, v.banana);
-    $("hello").textContent = `hi ${v.friendName}. i am ${v.banana}.`;
-    $("intro").textContent = `i'm a banana, and ${v.inviter} keeps a journal with me on skriblio. if they stay away too long, i tell you that and only that, and never a word of what they wrote.`;
-    $("wording").textContent = v.wording;
-    $("f").dataset.wording = v.wording;
-    $("f").dataset.friend = v.friendName;
-    $("f").dataset.banana = v.banana;
-    show("ask");
-  }
-
-  function finished(friend, banana) {
-    $("done-title").textContent = `noted, ${friend}.`;
-    $("done-body").textContent = `${banana} may write if your friend goes quiet. one friend hears when they've been quiet for a while, and if it goes on, another one does. each friend hears once, or a few times far apart if there's only one, and it stops when they write. never what they wrote. reply mute to any message to stop.`;
-    show("done");
-  }
-
-  $("f").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const f = e.currentTarget, go = $("go"), err = $("err");
-    go.disabled = true; err.hidden = true;
-    const r = await fetch(FN, {
-      method: "POST",
-      headers: { "content-type": "application/json", accept: "application/json" },
-      body: JSON.stringify({ token, phone: $("phone").value, wording: f.dataset.wording }),
-    }).catch(() => null);
-    if (r && r.ok) return finished(f.dataset.friend, f.dataset.banana);
-    if (r && r.status === 409) return show("paused");
-    err.textContent = r && r.status === 400 ? "that number doesn't look right. include the country code." : "something went wrong, so try again.";
-    err.hidden = false; go.disabled = false;
-  });
-
-  load();
+  // The visitor's language: the one picked on the site, else the browser's. Nothing is sent and the link isn't read.
+  (function () {
+    var words = {
+      de: ["Das ist gerade nicht verfügbar.", "Du musst nichts tun und kannst diese Seite schließen."], // copy: not shown (another language)
+      fr: ["ce n’est pas disponible pour le moment.", "tu n’as rien à faire et tu peux fermer cette page."], // copy: not shown (another language)
+      es: ["esto no está disponible en este momento.", "no tienes que hacer nada y puedes cerrar esta página."], // copy: not shown (another language)
+      it: ["al momento non è disponibile.", "non devi fare nulla e puoi chiudere questa pagina."], // copy: not shown (another language)
+    };
+    var pick = null;
+    try { pick = localStorage.getItem("skriblio-lang"); } catch (e) {}
+    var lang = (pick || (navigator.languages && navigator.languages[0]) || navigator.language || "").slice(0, 2).toLowerCase();
+    var own = Object.prototype.hasOwnProperty.call(words, lang) ? words[lang] : null;
+    if (!own) return;
+    document.documentElement.lang = lang;
+    document.getElementById("title").textContent = own[0];
+    document.getElementById("line").textContent = own[1];
+  })();
 </script>
 </body>
 </html>
