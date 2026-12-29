@@ -1,0 +1,156 @@
+/* skriblio.com from 1.3.6, over site.css. Copied to web/site-136.css by scripts/site-look136.mjs while SITE_136 is on.
+   The app's look: flat cream, Figtree for every word, and the serif for the one big title of a page. */
+:root {
+  --body: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: var(--body);
+}
+body { background-image: none; }
+/* flat: a phone throws no shadow, so none lies near a banana's feet; and a wide picture may reach the edges of the window */
+.pf-bezel { box-shadow: none; }
+body.home { overflow-x: clip; }
+body.home main { overflow-x: visible; }
+h2, h3, .hm h2, .hm-card h2, .hm-card h3, .hm-price h3, .legal h2, .legal h3, .faq summary, .hm-faq summary, .hm-list b, .fp-n, .fp-three li span { font-family: var(--body); font-weight: 600; letter-spacing: -0.015em; }
+.hm h2 { font-size: clamp(28px, 7vw, 38px); line-height: 1.14; }
+.hm-card h2, .hm-card h3, .hm-price h3 { font-size: 24px; line-height: 1.2; }
+.faq summary, .hm-faq summary { font-size: 18px; font-weight: 500; line-height: 1.35; letter-spacing: 0; }
+.pc-text { font-family: var(--body); font-weight: 500; font-size: 20px; line-height: 1.35; }
+.hm-hero h1 { font-size: clamp(46px, 12.5vw, 82px); line-height: 1; }
+nav.main, .langpick, .menu, .badge, .hm-label, .fine, .hm-hero .fine, .kicker, figcaption, .deskfilm figcaption, .desklive figcaption, .deskdays, footer.bottom { font-size: 14px; letter-spacing: 0; }
+.pc-top, .pc-foot, .pc-row span { font-size: 13px; letter-spacing: 0; }
+.wordmark { font-weight: 600; letter-spacing: -0.01em; }
+
+/* no word stands alone on a last line: centred lines come out even, and running text keeps two words together at its end */
+p, li, td, dd { text-wrap: pretty; }
+.fine, .pc-text, summary, figcaption, .btn { text-wrap: balance; }
+@media (min-width: 900px) { .hm-lead { text-wrap: balance; } } /* longer than a browser evens out on a phone */
+
+/* the bananas: smooth drawings, one scale for a whole row, feet on one line, nothing under them */
+.b3 { flex: none; width: calc(var(--w) * var(--k, 0.5) * 1px); height: auto; max-width: none; image-rendering: auto; }
+.wordmark img.b3 { width: calc(var(--w) * 0.11px); height: auto; image-rendering: auto; }
+.deskpick img.b3 { width: calc(var(--w) * 0.18px); height: auto; }
+.deskpick button { display: flex; align-items: flex-end; justify-content: center; }
+.hm-hero .hm-art img.b3, .fp-bananas img.b3 { width: calc(var(--w) * var(--k, 0.5) * 1px); height: auto; filter: none; image-rendering: auto; }
+.b3-row { display: flex; align-items: flex-end; justify-content: center; gap: 22px; }
+
+/* beside a page's title: the large drawings, two and a half times the still, so --k 0.5 is still half their pixels */
+.hm-hero .hm-art { --k: 0.3; width: 100%; align-items: flex-end; gap: 16px; }
+@media (min-width: 900px) { .hm-hero .hm-art { --k: 0.42; gap: 22px; } }
+.hm-hero .hm-art.still { --k: 0.5; }
+
+/* the ten: one row on a computer, two rows of five on a phone, on the plain page */
+.hm-cast { background: none; border: 0; border-radius: 0; box-shadow: none; max-width: none; flex-wrap: nowrap; align-items: flex-end; gap: 24px; padding: 0; }
+.hm-cast li { width: auto; height: auto; }
+.hm-cast img.b3 { width: calc(var(--w) * var(--k, 0.5) * 1px); height: auto; }
+@media (max-width: 899px) {
+  .hm-cast { --k: 0.3333; display: grid; grid-template-columns: repeat(5, auto); gap: 24px 12px; justify-content: center; align-items: end; padding: 0; }
+}
+/* nine of them while one is held back: the second row in the middle */
+@media (max-width: 719px) { .hm-cast:has(> :nth-child(9):last-child) > :nth-child(n + 6) { position: relative; left: 34px; } }
+@media (max-width: 359px) { .hm-cast { --k: 0.28; gap: 16px 8px; } }
+
+/* the small line under a list has air above it and stands in the middle like the rest */
+.hm-list + .fine { margin: 22px auto 0; text-align: center; }
+/* 'when you last journaled' over its three buttons on a phone, so they share one row where they fit */
+@media (max-width: 719px) { .deskdays span { flex: 0 0 100%; margin: 0; text-align: center; } .deskdays button { padding-left: 11px; padding-right: 11px; } }
+
+/* the picker under the desktop demo: two rows on a phone, so nobody stands past the edge */
+@media (max-width: 719px) { .deskpick { flex-wrap: wrap; justify-content: center; max-width: 232px; margin: 0 auto; } }
+
+/* the app's prompt pictures */
+.pen-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; width: 100%; max-width: 44rem; }
+.pen-row img { width: 100%; height: auto; border-radius: 18px; opacity: 0.85; }
+@media (max-width: 719px) { .pen-row { gap: 8px; } .pen-row img { border-radius: 12px; } }
+
+/* the worlds side by side on a computer, two by two on a phone */
+#home .pf-row { gap: 28px 24px; }
+#home .pf-row .pf { width: calc(50% - 12px); max-width: 240px; }
+/* three of them share one row on a phone too, so none stands alone under the others */
+@media (max-width: 599px) {
+  #home .pf-row:has(> .pf:nth-child(3):last-child) { gap: 12px; flex-wrap: nowrap; }
+  #home .pf-row:has(> .pf:nth-child(3):last-child) .pf { width: calc((100% - 24px) / 3); }
+  #home .pf-row:has(> .pf:nth-child(3):last-child) .pf-bezel { padding: 4px; border-radius: 20px; }
+  #home .pf-row:has(> .pf:nth-child(3):last-child) .pf img { border-radius: 16px; }
+}
+@media (min-width: 900px) { #home .pf-row .pf { width: 230px; } }
+
+/* home, version B: seven parts, close together. Phone first. */
+.hb-hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; justify-items: center; text-align: center; padding: 20px 0 0; }
+.hb-hero h1 { font-size: clamp(46px, 12.5vw, 88px); line-height: 1; text-wrap: balance; }
+.hb-hero .badges { justify-content: center; gap: 10px; }
+.hb-stage { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: end; gap: 22px 6px; margin-top: 10px; }
+.hb-stage .hb-group { --k: 0.235; gap: 6px; }
+/* no home screen yet: the four stand on one line with nothing between them */
+.hb-stage.bare { gap: 6px; }
+.hb-stage .pf { grid-column: 1 / -1; grid-row: 2; justify-self: center; width: 230px; }
+.hb-group { display: flex; align-items: flex-end; justify-content: center; gap: 20px; --k: 0.25; }
+.hb { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px; justify-items: center; padding: 64px 0 0; }
+.hb h2 { font-size: clamp(28px, 7vw, 40px); line-height: 1.12; margin-bottom: 14px; text-wrap: balance; }
+.hb-split .hm-copy { text-align: center; }
+.hb .hm-lead { margin-left: auto; margin-right: auto; }
+.hb .badges { justify-content: center; gap: 10px; margin-top: 18px; }
+/* the money words are long, so their lines start at one edge */
+#get.hb .hm-lead { text-align: left; }
+.hb-end { padding-bottom: 56px; }
+.hb-end .hm-faq { margin-top: 0; text-align: left; }
+.hb-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; width: 100%; max-width: 420px; padding: 20px; border-radius: 26px; background: var(--glass); border: 1px solid var(--glass-border); }
+.hb-card > img { grid-area: 2 / 1; width: 110px; height: auto; border-radius: 18px; }
+.hb-card .pc { display: contents; }
+.hb-card .pc-top, .hb-card .pc-row { grid-column: 1 / -1; }
+.hb-card .pc-text { grid-area: 2 / 2; text-align: left; }
+.hb-shots { display: flex; justify-content: center; gap: 16px; }
+.hb-shot { width: 160px; text-align: center; }
+.hb-shot p { margin: 12px 0 0; font-size: 16px; font-weight: 500; }
+.hb-shot .pf-bezel { padding: 5px; border-radius: 28px; }
+.hb-shot .pf img { border-radius: 23px; }
+/* the worlds: one picture from edge to edge, two by two on a phone, and three stay side by side */
+.wd { display: grid; grid-template-columns: 1fr 1fr; width: 100vw; margin: 0 calc(50% - 50vw); justify-self: center; }
+.wd[style*="--n:3"] { grid-template-columns: repeat(3, 1fr); }
+.wd-in { position: relative; display: block; overflow: hidden; }
+.wd-in > img:first-child { position: absolute; left: 0; width: 100%; max-width: none; height: auto; }
+.wd-him { position: absolute; height: auto; max-width: none; }
+/* the narrowest phones: title, sentence and both store buttons still fit on the first screen */
+@media (max-width: 359px) { .hb-hero h1 { font-size: 40px; } .hb-hero .badge { padding-left: 13px; padding-right: 13px; } .hb-shot { width: 128px; } .hb-stage .hb-group { --k: 0.18; } .hm-hero .hm-art { --k: 0.25; } }
+@media (min-width: 900px) {
+  .hb-hero { gap: 22px; padding-top: 44px; }
+  .hb-stage { grid-template-columns: auto auto auto; gap: 24px; margin-top: 22px; }
+  .hb-stage .hb-group { --k: 0.44; gap: 20px; }
+  .hb-stage.bare { grid-template-columns: auto auto; gap: 28px; }
+  .hb-stage.bare .hb-group { --k: 0.5; gap: 28px; }
+  .hb-stage .pf { grid-column: auto; grid-row: auto; width: 260px; }
+  .hb-group { --k: 0.5; gap: 28px; }
+  .hb { padding-top: 120px; gap: 44px; }
+  .hb-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: center; }
+  .hb-split .hm-copy { text-align: left; }
+  .hb-split .hm-lead { margin-left: 0; }
+  .hb-split .badges { justify-content: flex-start; }
+  .hb-split.flip .hm-copy { order: 2; }
+  .hb-card { gap: 22px; padding: 28px; }
+  .hb-card > img { width: 165px; }
+  .hb-shots { gap: 28px; }
+  .hb-shot { width: 220px; }
+  .hb-end { padding-bottom: 96px; }
+  .wd, .wd[style*="--n:3"] { grid-template-columns: repeat(var(--n), 1fr); }
+}
+
+/* a section whose screen has not been taken: a drawing of ours, large, with no phone round it, at half its pixels at most */
+.art { margin: 0; width: 100%; max-width: 480px; justify-self: center; }
+.art img { display: block; width: 100%; height: auto; border-radius: 32px; }
+.art.pair { --k: 0.42; display: flex; align-items: flex-end; justify-content: center; gap: 28px; }
+.art.pair img.b3 { width: calc(var(--w) * var(--k) * 1px); border-radius: 0; }
+@media (min-width: 900px) { .art.pair { --k: 0.5; } }
+
+/* ---- legal pages: in the middle like the rest, and a table is one block for each row, its column's name beside each cell, so nothing is cut off on a phone */
+.legal { margin-left: auto; margin-right: auto; }
+.legal table, .legal tbody { display: block; overflow: visible; }
+.legal thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.legal tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--glass-border); }
+.legal td { position: relative; display: block; min-width: 0; padding: 4px 0 4px 126px; border: 0; line-height: 1.5; overflow-wrap: anywhere; }
+.legal td::before { content: attr(data-l); position: absolute; left: 0; white-space: nowrap; color: var(--soft); }
+.legal td:first-child { padding-left: 0; font-weight: 600; }
+.legal td:first-child::before { content: none; }
+
+/* the desktop panel's own pictures on /desktop/, under their words: half their pixels at most, the panel alone as wide as a phone */
+.dk-still { margin: 0; width: 100%; max-width: 800px; justify-self: center; margin-inline: auto; }
+.dk-still.desk-jump { max-width: 560px; }
+.dk-still.desk-tree { max-width: 320px; }
+.dk-still img { display: block; width: 100%; height: auto; border-radius: 16px; }
